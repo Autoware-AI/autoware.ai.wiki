@@ -34,7 +34,7 @@
 
 ### How to build
 
-1. (Version 1.11 or newer) Install `colcon`
+1. *Version 1.11 or newer* Install `colcon`
 
    ```
    $ sudo apt-get install -y python3-pip python3-setuptools
