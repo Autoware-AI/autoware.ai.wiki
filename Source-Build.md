@@ -103,4 +103,4 @@ To build these nodes please follow the respective node's README
 
 ### Next steps
 
-See the quick start for how to start Autoware.AI using some sample data.
+See the [ROS bag file demo](https://gitlab.com/autowarefoundation/autoware.ai/autoware/wikis/ROSBAG-Demo) for how to start Autoware.AI using some sample data.
