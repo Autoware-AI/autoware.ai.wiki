@@ -1,6 +1,6 @@
 ### Users Guide (Mandatory)
 
-1. [Sensingbagb](Sensing)
+1. [Sensing](Sensing)
 1. [Localization](Localization)
 1. [Detection](Detection)
 1. [Decision](Decision)
