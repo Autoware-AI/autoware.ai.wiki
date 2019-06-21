@@ -68,7 +68,7 @@
 　　　- For "Calibration Type", select "Camera->Velodyne" and press OK.<br>
 　　　*It can start after Play->Pause ROSBAG.
 
-　　![fig. 3.2](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_2.png)
+　　![fig. 3.2](images_Calibration/fig3_2.png)
 
 3.3　To change Pattern Size and Pattern Number, after changing the value, click (X)<br>
 　　　on the upper left to temporarily exit and restart the Calibration Tool Kit.<br>
@@ -76,18 +76,18 @@
 　　　　- Pattern Size： 0.108 X 0.108<br>
 　　　　- Pattern Number： 6 X 8
 
-　　![fig. 3.3](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_3.png)
+　　![fig. 3.3](images_Calibration/fig3_3.png)
 
 3.4　Release Pause of the ROSBAG for a moment, and Pause again.
 
 3.5　At large display, align the four image display panels in quarters.
 
-　　![fig. 3.5.1](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_5_1.png)
+　　![fig. 3.5.1](images_Calibration/fig3_5_1.png)
 
 　　　At small display, make the upper-left and upper-right panels larger and the lower-left and<br>
 　　　lower-right panels smaller, as below.
 
-　　![fig. 3.5.2](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_5_2.png)
+　　![fig. 3.5.2](images_Calibration/fig3_5_2.png)
 
 3.6　The upper-left Camera Image Panel displays the current camera image.<br>
 　　　Adjust the image position so that the checkerboard is at the center of the panel.<br>
@@ -97,14 +97,14 @@
 　　　　- With the scrollbar or the cursor keys, the image moves vertically and horizontally.<br>
 　　　　- With the mouse wheel, the image moves up and down.
 
-　　![fig. 3.6](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_6.png)
+　　![fig. 3.6](images_Calibration/fig3_6.png)
 
 3.7　The upper-right Point Cloud Image Panel shows the current Velodyne point clouds.<br>
 　　　At first the view point is downward from Velodyne, so it's too low to see anything.<br>
 　　　Press "↓" once to display point clouds as if Velodyne look down from above.<br>
 　　　(If the background color is black, press "b" to change the background color to gray.[Note:3](#note3))
 
-　　![fig. 3.7.1](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_7_1.png)
+　　![fig. 3.7.1](images_Calibration/fig3_7_1.png)
 
 　　　*The operation in the Point Cloud Image Panel is as follows.<br>
 　　　　- Viewpoint movement: ↑=forth, ↓=back, ←=left, →=right, PgUp=up, PgDn=down<br>
@@ -114,19 +114,19 @@
 　　　　- Change background color: b<br>
 　　　　- Change viewpoint movement: mouse wheel forward=increase, backword=decrease
 
-　　![fig. 3.7.2](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_7_2e.png)
+　　![fig. 3.7.2](images_Calibration/fig3_7_2e.png)
 
 　　　Key operation of viewpoint movement in Point Cloud Image Panel.<br>
 　　　Please release Num Lock.<br>
 　　　Adjust the amount of viewpoint movement with the mouse wheel.<br>
 　　　*As the viewpoint moves, the image moves in the opposite direction.
 
-　　![fig. 3.7.3](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_7_3e.png)
+　　![fig. 3.7.3](images_Calibration/fig3_7_3e.png)
 
 　　　Key operation of viewpoint rotation in Point Cloud Image Panel.<br>
 　　　*As the viewpoint rotates, the image moves in the opposite direction.
 
-　　![fig. 3.7.4](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_7_4e.png)
+　　![fig. 3.7.4](images_Calibration/fig3_7_4e.png)
 
 　　　Mouse operation on Point Cloud Image Panel.<br>
 　　　(For point cloud extraction/cancellation, only the Captured Point Cloud Image Panel.)
@@ -144,7 +144,7 @@
 　　　　　and lower pose to the position where the checker board can be seen, the later<br>
 　　　　　operation becomes easy.
 
-　　![fig. 3.7.5](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_7_5.png)
+　　![fig. 3.7.5](images_Calibration/fig3_7_5.png)
 
 3.8　Press the Grab button to capture the camera image and Velodyne point clouds.<br>
 　　　When fail to capture, you can cancel with the Remove button.<br>
@@ -159,7 +159,7 @@
 　　　*The operation method of the Captured Camera Image Panel is the same as the<br>
 　　　　Camera Image Panel on the upper-left.
 
-　　![fig. 3.9](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_9.png)
+　　![fig. 3.9](images_Calibration/fig3_9.png)
 
 3.10　The lower-right Grabbed Point Cloud Image Panel displays the captured Velodyne clouds.<br>
 　　　A tab of "Velodyne_0" has been created.<br>
@@ -172,7 +172,7 @@
 　　　*The method of operating the Grabbed Point Cloud Image Panel is the same as the<br>
 　　　　Point Cloud Image Panel on the upper-right.
 
-　　![fig. 3.10](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_10.png)
+　　![fig. 3.10](images_Calibration/fig3_10.png)
 
 3.11　Visually check that the cursor (circle) is placed at the center of the checkerboard,<br>
 　　　the circles overlap in parallel with the checkerboard face, and the line perpendicular to<br>
@@ -184,27 +184,27 @@
 　　　proportional to the distance from the viewpoint, and displayed so as to be parallel to<br>
 　　　the point cloud in the circle.
 
-　　![fig. 3.11](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_11.png)
+　　![fig. 3.11](images_Calibration/fig3_11.png)
 
 3.12　Release Pause of ROSBAG and grab the remaining 29 near poses consecutively while<br>
 　　　watching the upper-left Camera Image Panel and the upper-right Point Cloud Image Panel.<br>
 　　　Tabs of "Image_1-29" are created in the lower-left Grabbed Camera Image Panel.<br>
 　　　Tabs of "Velodyne_1-29" are created in the lower-right Grabbed Point Cloud Image Panel.
 
-　　![fig. 3.12](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_12.png)
+　　![fig. 3.12](images_Calibration/fig3_12.png)
 
 3.13　Pause the ROSBAG once the camera image is far-center-lower-front pose.<br>
 　　　Adjust the image position of the upper-left Camera Image Panel and the upper-right<br>
 　　　Point Cloud Image Panel to make it easy to see.
 
-　　![fig. 3.13](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_13.png)
+　　![fig. 3.13](images_Calibration/fig3_13.png)
 
 3.14　Release Pause of ROSBAG and grab the remaining 30 far poses consecutively while watching<br>
 　　　the upper-left Camera Image Panel and the upper-right Point Cloud Image Panel.<br>
 　　　Tabs of "Image_30-59" are created on the lower-left Grabbed Camera Image Panel.<br>
 　　　Tabs of "Velodyne_30-59" are created in the lower-right Grabbed Point Cloud Image Panel.
 
-　　![fig. 3.14](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_14.png)
+　　![fig. 3.14](images_Calibration/fig3_14.png)
 
 3.15　Stop ROSBAG.
 
@@ -228,7 +228,7 @@
 　　　Panel, (cancel by right click, and re-extract with left click), then try again<br>
 　　　Calibrate button and Project button.
 
-　　![fig. 3.19](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_19.png)
+　　![fig. 3.19](images_Calibration/fig3_19.png)
 
 3.20　If there is no problem, press the Save button and save the calibration result with an<br>
 　　　appropriate file name (extension ".yaml" is recommended).<br>
@@ -270,7 +270,7 @@
 　With only one line, the green circle can not be correctly displayed on the checkerboard surface<br>
 　because the surface can not be determined.
 
-　　　　![fig. A2](https://github.com/CPFL/Autoware/wiki/images_Calibration/a2_1.gif)
+　　　　![fig. A2](images_Calibration/a2_1.gif)
 
 　*The worst case is when the scanline is in the center of the green circle. (see left figure)<br>
 　　In this case, if there is no next scanline within half the diameter of the circle,<br>
