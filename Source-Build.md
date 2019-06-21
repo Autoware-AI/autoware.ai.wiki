@@ -54,7 +54,7 @@
    For the 1.12 release:
 
    ```
-   $ wgethttps://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/1.12.0/autoware.ai.repos?inline=false 
+   $ wget https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/1.12.0/autoware.ai.repos?inline=false 
    ```
 
    (Replace "1.12.0" with another version number to download that version.)
