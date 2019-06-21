@@ -67,7 +67,7 @@
 　　　・「Calibration Type」は「Camera->Velodyne」を選択し、OKを押します。<br>
 　　　※事前にROSBAGをPlay-Pauseしないと起動できません。
 
-　　![fig. 3.2](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_2.png)
+　　![fig. 3.2](images_Calibration/fig3_2.png)
 
 3.3　Pattern SizeとPattern Numberを変更する場合は、値を変更した後、左上の(×)を<br>
 　　　クリックしてCalibration Tool Kitを一旦終了した後、Calibration Tool Kitを<br>
@@ -76,19 +76,19 @@
 　　　　・Pattern Size： 0.108 × 0.108<br>
 　　　　・Pattern Number： 6 × 8
 
-　　![fig. 3.3](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_3.png)
+　　![fig. 3.3](images_Calibration/fig3_3.png)
 
 3.4　ROSBAGを一瞬Pause解除し、再度Pauseします。
 
 3.5　ディスプレィが大きい時は、4つの画像表示パネルを、田の字型に表示される<br>
 　　　ようにします。
 
-　　![fig. 3.5.1](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_5_1.png)
+　　![fig. 3.5.1](images_Calibration/fig3_5_1.png)
 
 　　　ディスプレィが狭い時は、以下のように、左上と右上のパネルを大きく、<br>
 　　　左下と右下のパネルを小さくしておきます。
 
-　　![fig. 3.5.2](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_5_2.png)
+　　![fig. 3.5.2](images_Calibration/fig3_5_2.png)
 
 3.6　左上のカメラ画像パネルは、現在のカメラ画像を表示します。<br>
 　　　チェッカーボードが画面中心になるように画像位置を調整します。<br>
@@ -99,14 +99,14 @@
 　　　・スクロールバーやカーソルキーで、画像が上下左右に動きます。<br>
 　　　・マウスホイールで、画像が上下に動きます。
 
-　　![fig. 3.6](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_6.png)
+　　![fig. 3.6](images_Calibration/fig3_6.png)
 
 3.7　右上の点群画像パネルは、現在のVelodyne点群を表示します。<br>
 　　　最初は視点がVelodyneの位置から下向きなので、低すぎて何も見えません。<br>
 　　　"↓"を一回押して、Velodyneを上空から見下ろす感じで点群を表示します。<br>
 　　　（背景色が黒の場合は、"b"を押して背景色を灰色に変更しておきます。[※3](#note3)）
 
-　　![fig. 3.7.1](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_7_1.png)
+　　![fig. 3.7.1](images_Calibration/fig3_7_1.png)
 
 　　　※点群画像パネルでの操作は、以下の通りです。<br>
 　　　　・視点移動： ↑=前、↓=後、←=左、→=右、PgUp=上、PgDn=下<br>
@@ -116,19 +116,19 @@
 　　　　・背景色変更： b<br>
 　　　　・視点移動量変更： マウスホイール前=増加、マウスホイール後=減少
 
-　　![fig. 3.7.2](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_7_2j.png)
+　　![fig. 3.7.2](images_Calibration/fig3_7_2j.png)
 
 　　　点群画像パネルでの視点移動のキー操作<br>
 　　　Num Lockは解除してください。<br>
 　　　視点移動量は、マウスホイールで調節します。<br>
 　　　※視点移動なので、画面は反対方向に動きます。
 
-　　![fig. 3.7.3](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_7_3j.png)
+　　![fig. 3.7.3](images_Calibration/fig3_7_3j.png)
 
 　　　点群画像パネルでの視点回転のキー操作<br>
 　　　※視点回転なので、画面は反対方向に動きます。
 
-　　![fig. 3.7.4](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_7_4j.png)
+　　![fig. 3.7.4](images_Calibration/fig3_7_4j.png)
 
 　　　点群画像パネルでのマウス操作<br>
 　　　（点群抽出／解除は、捕捉点群画像パネルのみ）
@@ -148,7 +148,7 @@
 　　　　　　この時、中・下だけでなく、右・左・上・下のポーズでもチェッカーボード<br>
 　　　　　　が見える位置に合わせておくと、後の操作が楽になります。
 
-　　![fig. 3.7.5](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_7_5.png)
+　　![fig. 3.7.5](images_Calibration/fig3_7_5.png)
 
 3.8　Grabボタンを押して、カメラ画像とVelodyne点群を捕捉します。<br>
 　　　捕捉に失敗した時は、Removeボタンで取り消しができます。<br>
@@ -162,7 +162,7 @@
 　　　確認後は、パネルを小さくしておきます。<br>
 　　　※捕捉カメラ画像パネルの操作方法は、左上のカメラ画像パネルと同じです。
 
-　　![fig. 3.9](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_9.png)
+　　![fig. 3.9](images_Calibration/fig3_9.png)
 
 3.10　右下のパネル（捕捉点群画像）は、捕捉したVelodyne点群を表示します。<br>
 　　　"Velodyne_0" のタブが作成されています。<br>
@@ -172,7 +172,7 @@
 　　　ここでは、円の中心軸のみが重要であり、円に対して平行な線は無視して構いません。<br>
 　　　※捕捉点群画像パネルの操作方法は、右上の点群画像パネルと同じです。
 
-　　![fig. 3.10](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_10.png)
+　　![fig. 3.10](images_Calibration/fig3_10.png)
 
 3.11　目視にて、カーソル(円)をチェッカーボードの中心に置き、円がチェッカーボード面に<br>
 　　　平行に重なっていて、円に対して垂直な線がチェッカーボード面に対して垂直になって<br>
@@ -183,27 +183,27 @@
 　　　緑の円の直径は実寸([※2](#note2)参照)で、視点との距離に反比例したサイズであり、<br>
 　　　かつ円内の点群に対して平行になるように、画面上に表示されます。
 
-　　![fig. 3.11](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_11.png)
+　　![fig. 3.11](images_Calibration/fig3_11.png)
 
 3.12　ROSBAGをPause解除し、左上のカメラ画像パネルと右上の点群画像パネルを見ながら、<br>
 　　　残り29の近距離のポーズを連続してGrabします。<br>
 　　　左下の捕捉カメラ画像パネルには、Image_1～29 のタブが作成されます。<br>
 　　　右下の捕捉点群画像パネルには、Velodyne_1～29 のタブが作成されます。
 
-　　![fig. 3.12](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_12.png)
+　　![fig. 3.12](images_Calibration/fig3_12.png)
 
 3.13　カメラ画像が遠・中央・下・正面のポーズで、ROSBAGをPauseします。<br>
 　　　左上のカメラ画像パネルと右上の点群画像パネルの画像位置を調整して、<br>
 　　　見やすい位置にします。
 
-　　![fig. 3.13](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_13.png)
+　　![fig. 3.13](images_Calibration/fig3_13.png)
 
 3.14　ROSBAGをPause解除し、左上のカメラ画像パネルと右上の点群画像パネルを見ながら、<br>
 　　　残り30の遠距離のポーズを連続してGrabします。<br>
 　　　左下の捕捉カメラ画像パネルには、Image_30～59 のタブが作成されます。<br>
 　　　右下の捕捉点群画像パネルには、Velodyne_30～59 のタブが作成されます。
 
-　　![fig. 3.14](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_14.png)
+　　![fig. 3.14](images_Calibration/fig3_14.png)
 
 3.15　ROSBAGをStopします。
 
@@ -225,7 +225,7 @@
 　　　の抽出点群の位置を修正(右クリックで取り消し、左クリックで再抽出)した後、<br>
 　　　再度Calibrate→Projectしてみます。
 
-　　![fig. 3.19](https://github.com/CPFL/Autoware/wiki/images_Calibration/fig3_19.png)
+　　![fig. 3.19](images_Calibration/fig3_19.png)
 
 3.20　誤差が問題なさそうであれば、Saveボタンを押し、キャリブレーション結果を<br>
 　　　適当なファイル名(拡張子は".yaml"を推奨)で保存します。<br>
@@ -267,7 +267,7 @@
 　ライン1本だけでは、面が確定できないため、緑の円がチェッカーボード面上に正しく<br>
 　表示されません。
 
-　　　　![fig. A2](https://github.com/CPFL/Autoware/wiki/images_Calibration/a2_1.gif)
+　　　　![fig. A2](images_Calibration/a2_1.gif)
 
 　　　※スキャンラインが、緑の円の中心にある場合が最悪ケース。（上図）<br>
 　　　　この場合、円の直径の半分以内の距離に、次のスキャンラインが無ければ、<br>

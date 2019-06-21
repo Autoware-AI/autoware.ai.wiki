@@ -107,8 +107,8 @@ You can build the Autoware runtime environment using nvidia-docker. You may choo
 ### Case 1: Using Docker Hub "As Is"
    Move to the docker/generic directory in Autoware.
    ``` bash
-   $ git clone https://github.com/CPFL/Autoware.git
-   $ cd Autoware/docker/generic
+   $ git clone https://gitlab.com/autowarefoundation/autoware.ai/autoware.git
+   $ cd autoware/docker/generic
    ``` 
    If you use the versions older than 1.10.0, modify the last sentence of run.sh in that directory: `autoware-$1` --> `autoware/autoware:latest-kinetic`
    (*comment out does not work, need to modify)
@@ -129,8 +129,8 @@ You can build the Autoware runtime environment using nvidia-docker. You may choo
 
    Move to the docker directory in Autoware.
    ``` bash
-   $ git clone https://github.com/CPFL/Autoware.git
-   $ cd Autoware/docker/generic
+   $ git clone https://gitlab.com/autowarefoundation/autoware.ai/autoware.git
+   $ cd autoware/docker/generic
    ``` 
    Run build.sh kinetic if you use Ubuntu 16.04.
    ``` bash

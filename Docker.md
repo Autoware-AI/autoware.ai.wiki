@@ -1,4 +1,4 @@
-To install Autoware, we strongly recommend using our Docker environments. The supported version of Autoware is newer than 1.6.0. In case that you do not want to use Docker for installation, please follow the instruction provided by [Source Build](https://github.com/CPFL/Autoware/wiki/Source-Build).
+To install Autoware, we strongly recommend using our Docker environments. The supported version of Autoware is newer than 1.6.0. In case that you do not want to use Docker for installation, please follow the instruction provided by [Source Build](Source-Build).
 
 ## Generic x86 (64 bits)
 
@@ -9,7 +9,7 @@ The preferred computing environments are listed as follows:
 * More than 30GB of SSD
 * NVIDIA GTX GeForce GPU (980M or higher performance)
 
-[>> Install to Generic x86](https://github.com/CPFL/Autoware/wiki/Generic-x86-Docker)
+[>> Install to Generic x86](Generic-x86-Docker)
 
 ## NVIDIA DRIVE
 
@@ -31,4 +31,4 @@ Coming soon.
 
 The preferred main memory size is 16GB to 32GB.
 
-[>> Install to SynQuacer E](https://github.com/CPFL/Autoware/wiki/SynQuacer-E-Docker)
+[>> Install to SynQuacer E](SynQuacer-E-Docker)

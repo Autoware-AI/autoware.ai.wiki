@@ -2,7 +2,7 @@
 
 ## Welcome to the Autoware.AI Wiki
 
-Autoware.AI is **ROS-based open-source software**, enabling self-driving vehicles to be tested in private areas, urban roads, and highways. Another variant of Autoware, _a.k.a._, [Autoware.Auto](https://gitlab.com/AutowareAuto), is also under development for the purpose of commercial deployment of self-driving vehicles with functional safety capabilities. The current version of Autoware.AI provides, but not limited to, the functional modules described below. 
+Autoware.AI is **ROS-based open-source software**, enabling self-driving vehicles to be tested in private areas, urban roads, and highways. Another variant of Autoware, _a.k.a._, [Autoware.Auto](https://gitlab.com/autowarefoundation/autoware.auto), is also under development for the purpose of commercial deployment of self-driving vehicles with functional safety capabilities. The current version of Autoware.AI provides, but not limited to, the functional modules described below. 
 
 _Localization_ depends on **3D high-definition map** data and the **NDT** algorithm. The result of _Localization_ is complemented by the **Kalman Filter** algorithm, using odometry information obtained from **CAN** messages and **GNSS/IMU** sensors.
  
@@ -18,22 +18,22 @@ To conclude, Autoware provides a complete software stack for self-driving vehicl
 
 ## Getting Started
 
-1. [Installation](https://github.com/CPFL/Autoware/wiki/Installation)
-1. [ROSBAG Demo](https://github.com/CPFL/Autoware/wiki/ROSBAG-Demo)
-1. [Simulation Demo](https://github.com/CPFL/Autoware/wiki/Simulation-Demo)
-1. [Field Test](https://github.com/CPFL/Autoware/wiki/Field-Test)
+1. [Installation](Installation)
+1. [ROSBAG Demo](ROSBAG-Demo)
+1. [Simulation Demo](Simulation-Demo)
+1. [Field Test](Field-Test)
 
 ## Communication Tools
 
-1. [Slack](https://autoware.herokuapp.com/) (for everybody)
-1. [ROS Discourse](https://discourse.ros.org/c/autoware) (for developers)
-1. [ROS Answer](https://answers.ros.org/questions/scope:all/sort:activity-desc/tags:autoware/page:1/) (for users)
+1. [ROS Answers](https://answers.ros.org/questions/scope:all/sort:activity-desc/tags:autoware/page:1/); this is the correct place to go to ask for help
+1. [ROS Discourse](https://discourse.ros.org/c/autoware); this is the preferred location for general discussion
+1. [Slack](https://autoware.herokuapp.com/); you can go here to have a chat to other people using Autoware
 
 ## Frequently Asked Questions
 
 ### History of Autoware 
 
-The original version of Autoware was officially released in August 2015 by the research group of Nagoya University directed by Prof. Shinpei Kato. Later in December 2015, [Tier IV](https://www.tier4.jp) was founded by Prof. Shinpei Kato to maintain Autoware and apply it for real self-driving vehicles. As time goes by, Autoware has become an recognized open-source project on the GitHub. In December 2018, Tier IV decided to transfer the ownership of Autoware to [The Autoware Foundation](https://www.autoware.org), which was co-founded by Tier IV, [Apex.AI](https://www.apex.ai), and [Linaro](https://www.linaro.org/). Now that Autoware is maintained by The Autoware Foundation, the roadmap, policy, and future of Autoware can be determined by the member companies rather than a particular individual company. We believe this makes Autoware be a _true_ open-source project. 
+The original version of Autoware was officially released in August 2015 by the research group of Nagoya University directed by Prof. Shinpei Kato. Later in December 2015, [Tier IV](https://www.tier4.jp) was founded by Prof. Shinpei Kato to maintain Autoware and apply it for real self-driving vehicles. As time goes by, Autoware has become a well-recognized open-source project. In December 2018, Tier IV decided to transfer the ownership of Autoware to [The Autoware Foundation](https://www.autoware.org), which was co-founded by Tier IV, [Apex.AI](https://www.apex.ai), and [Linaro](https://www.linaro.org/). Now that Autoware is maintained by The Autoware Foundation, the roadmap, policy, and future of Autoware can be determined by the member companies rather than a particular individual company. We believe this makes Autoware be a _true_ open-source project. 
 
 ### What is required to use Autoware?
 

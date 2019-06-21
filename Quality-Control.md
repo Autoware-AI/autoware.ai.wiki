@@ -1,6 +1,6 @@
 
 # Common Build Flags
-[autoware_build_flags](https://github.com/CPFL/Autoware/tree/develop/ros/src/common/cmake/autoware_build_flags) controls the build flags of the entire components in Autoware. If a new package is added into Autoware, please use it as shown in the following examples.
+[autoware_build_flags](https://gitlab.com/autowarefoundation/autoware.ai/common/tree/master/autoware_build_flags) controls the build flags of the entire components in Autoware. If a new package is added into Autoware, please use it as shown in the following examples.
 
 ## package.xml
 ```diff

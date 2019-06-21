@@ -1,6 +1,6 @@
 *The version of Autoware provided via DRIVE PX2 Docker is 1.6.2 and not updated for a long time.*
 
-This page guides you to install and run Autoware on the NVIDIA DRIVE PX2 platform using Docker. **Note that DRIVE PX2 requires you to be a licensee of NVIDIA DRIVE and DevZone**. To complete the installation process introduced below, please contact Autoware Developers Group at autoware@googlegroups.com. For other platforms, such as Generic x86, please check [here](https://github.com/CPFL/Autoware/wiki/Docker) whether they are supported. The outline of this page is as follows:
+This page guides you to install and run Autoware on the NVIDIA DRIVE PX2 platform using Docker. **Note that DRIVE PX2 requires you to be a licensee of NVIDIA DRIVE and DevZone**. To complete the installation process introduced below, please contact Autoware Developers Group at autoware@googlegroups.com. For other platforms, such as Generic x86, please check [here](Docker) whether they are supported. The outline of this page is as follows:
 
 1. Docker Setup
 1. Autoware Setup
@@ -34,7 +34,7 @@ This page guides you to install and run Autoware on the NVIDIA DRIVE PX2 platfor
 - CUDA 9.0 installed
 
 ### Docker Image Installation
-* Download [install_autoware_drivepx2_docker.sh](https://github.com/CPFL/Autoware/blob/master/docker/nvidia/install_autoware_drivepx2_docker.sh).
+* Download [install_autoware_drivepx2_docker.sh](https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/master/docker/nvidia/install_autoware_drivepx2_docker.sh?inline=false).
 * Change to the download directory, and execute the following commands in the terminal. *Note that the script will modify `.bashrc` to add Autoware to the path env variable. If you a different shell than bash, please add "/usr/local/autoware/bin" to `${PATH}`.*
 
    ```bash
@@ -57,10 +57,10 @@ Autoware RTM should be displayed.
 
 Autoware integrates a ROS interface to communicate with the DriveWorks API. This interface is provided as the *autoware_driveworks_interface* package, where the actual codebase is protected by the binary format due to a proprietary constraint of DriveWorks. When using DriveWorks with Autoware, we encourage you to use the DriveWorks Sensor Abstraction Layer (SAL), which provides a universal interface for different sensors, such as LiDARs and cameras, to be efficiently managed on the DRIVE PX2 platform.
 
-![flow_gmsl](https://raw.githubusercontent.com/CPFL/Autoware/master/docker/nvidia/docs/autoware_driveworks_overview.png)
+![flow_gmsl](https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/master/docker/nvidia/docs/autoware_driveworks_overview.png)
 
 ### Basic Flow of Image Sensing with GMSL Cameras 
-![flow_gmsl](https://raw.githubusercontent.com/CPFL/Autoware/master/docker/nvidia/docs/flow_gmsl.png)
+![flow_gmsl](https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/master/docker/nvidia/docs/flow_gmsl.png)
 
 ### Basic Flow of Image Recognition with TensorRT
-![flow_tensorrt](https://raw.githubusercontent.com/CPFL/Autoware/master/docker/nvidia/docs/flow_tensorrt.png)
+![flow_tensorrt](https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/master/docker/nvidia/docs/flow_tensorrt.png)

@@ -1,4 +1,5 @@
-To install Autoware, we strongly recommend using [Autoware Docker](https://github.com/CPFL/Autoware/wiki/Docker). Otherwise, you can follow the instruction provided by [README.md](https://github.com/CPFL/Autoware/blob/master/README.md).
+To install Autoware, we strongly recommend using [Autoware Docker](Docker).
+Otherwise, you can install it from source by following the [source build](Source-Build) instructions.
 
 ### Spec Recommendation
 

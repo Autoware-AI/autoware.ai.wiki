@@ -88,9 +88,8 @@ You can build the Autoware runtime environment using docker. You may choose eith
 
 Move to the docker/96boards directory in Autoware.
 ```
-$ git clone https://github.com/CPFL/Autoware.git
-$ cd Autoware
-$ git checkout develop
+$ git clone https://gitlab.com/autowarefoundation/autoware.ai/autoware.git
+$ cd autoware
 $ cd docker/96boards
 ```
 
@@ -111,9 +110,8 @@ $ sudo sh run.sh kinetic {SHARED_DIR_PATH}
 
 Move to the docker directory in Autoware.
 ```
-$ git clone https://github.com/CPFL/Autoware.git
-$ cd Autoware
-$ git checkout develop
+$ git clone https://gitlab.com/autowarefoundation/autoware.ai/autoware.git
+$ cd autoware
 $ cd docker/96boards
 ```
 

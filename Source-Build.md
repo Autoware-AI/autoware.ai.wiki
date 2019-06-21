@@ -6,9 +6,9 @@
 - FlyCapture2 (optional)
 - Armadillo (optional)
 
-**Please use Autoware v1.9.1, or lower if you wish to run on ROS Indigo.**
+**Please use Autoware v1.9.1 or lower if you wish to run on ROS Indigo.**
 
-### System dependencies for Ubuntu 14.04 Indigo
+#### System dependencies for Ubuntu 14.04 Indigo
 
 ```
 % sudo apt-get install -y  python-catkin-pkg python-rosdep python-wstool ros-$ROS_DISTRO-catkin
@@ -19,57 +19,79 @@
 
 **NOTE: Please do not install ros-indigo-velodyne-pointcloud package. If it is already installed, please uninstall it.**
 
-### System dependencies for Ubuntu 16.04 Kinetic
+
+#### System dependencies for Ubuntu 16.04 Kinetic
 ```
 % sudo apt-get update
 % sudo apt-get install -y python-catkin-pkg python-rosdep python-wstool ros-$ROS_DISTRO-catkin libmosquitto-dev gksu
 ```
 
-**NOTE: Following packages are not supported in ROS Kinetic.**
+**NOTE: The following packages are not supported in ROS Kinetic.**
 - gazebo
 - orb slam
 - dpm ocv
 
+
 ### How to build
 
-1. Clone the repository
+1. (Version 1.11 or newer) Install `colcon`
 
-```
-$ cd $HOME
-$ git clone https://github.com/CPFL/Autoware.git --recurse-submodules
-```
-or if you already have a copy of the repo, run `$ git submodule update --init --recursive`
+   ```
+   $ sudo apt-get install -y python3-pip python3-setuptools
+   $ sudo pip3 install -U setuptools
+   $ sudo apt-get install -y python3-colcon-common-extensions
+   ```
 
-2. Initialize the workspace, let rosdep to install the missing dependencies and compile.
+1. Create a workspace
 
-#### Build with colcon (v1.11 and above)
+   ```
+   $ mkdir -p autoware.ai/src
+   $ cd autoware.ai
+   ```
 
-Install colcon, and its dependencies:
-```
-$ sudo apt-get install -y python3-pip python3-setuptools
-$ sudo pip3 install -U setuptools
-$ sudo apt-get install -y python3-colcon-common-extensions
-```
+1. Download the workspace configuration for Autoware.AI.
 
-Compile 
-```
-$ cd ~/Autoware/ros/
-$ rosdep update
-$ rosdep install -y --from-paths src --ignore-src --rosdistro $ROS_DISTRO
-$ ./colcon_release
+   For the 1.12 release:
 
-```
+   ```
+   $ wgethttps://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/1.12.0/autoware.ai.repos?inline=false 
+   ```
 
-#### Build with catkin_make (v1.10 and below)
+   (Replace "1.12.0" with another version number to download that version.)
 
-```
-$ cd ~/Autoware/ros/src
-$ catkin_init_workspace
-$ cd ../
-$ rosdep update
-$ rosdep install -y --from-paths src --ignore-src --rosdistro $ROS_DISTRO
-$ ./catkin_make_release
-```
+   For the master version (bleeding edge):
+
+   ```
+   $ wget https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/master/autoware.ai.repos?inline=false
+   ```
+
+1. Download Autoware.AI into the workspace.
+
+   ```
+   $ vcs import src < autoware.ai.repos
+   ```
+
+1. Install dependencies using `rosdep`.
+
+   ```
+   $ rosdep update
+   $ rosdep install -y --from-paths src --ignore-src --rosdistro $ROS_DISTRO
+   ```
+
+1. Compile the workspace
+
+   *Version 1.11 or newer* Compile using `colcon`.
+
+   ```
+   $ colcon build
+   ```
+
+   *Version 1.10 or older* Compile using `catkin`
+
+   ```
+   $ catkin_make
+   ```
+
 
 ### DNN-based nodes
 
@@ -79,9 +101,6 @@ To build these nodes please follow the respective node's README
 [SSD](https://github.com/CPFL/Autoware/tree/master/ros/src/computing/perception/detection/vision_detector/packages/vision_ssd_detect/README.md)
 **Darknet** is now included in Autoware perception.
 
-### How to start
+### Next steps
 
-```
-$ cd $HOME/Autoware/ros
-$ ./run
-```
+See the quick start for how to start Autoware.AI using some sample data.

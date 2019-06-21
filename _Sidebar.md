@@ -1,23 +1,22 @@
-[![Autoware Offical Logo](https://github.com/CPFL/Autoware/raw/master/docs/images/autoware_logo_1.png?height=54&width=320)](https://www.autoware.ai)
+[![Autoware Offical Logo](https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/master/docs/images/autoware_logo_1.png?height=54&width=320)](https://www.autoware.ai)
 
-### [[Wiki Home](https://github.com/CPFL/Autoware/wiki)]
+### [[Wiki Home](https://gitlab.com/autowarefoundation/autoware.ai/autoware/wikis/home)]
 ***
 ### Users Guide
 
-1. [Installation](https://github.com/CPFL/Autoware/wiki/Installation)
-    1. [Docker](https://github.com/CPFL/Autoware/wiki/Docker)
-    1. [Source](https://github.com/CPFL/Autoware/wiki/Source-Build)
-1. [ROSBAG Demo](https://github.com/CPFL/Autoware/wiki/ROSBAG-Demo)
-1. [Simulation Demo](https://github.com/CPFL/Autoware/wiki/Simulation-Demo)
-1. [Field Test](https://github.com/CPFL/Autoware/wiki/Field-Test)
+1. [Installation](Installation)
+    1. [Docker](Docker)
+    1. [Source](Source-Build)
+1. [ROSBAG Demo](ROSBAG-Demo)
+1. [Simulation Demo](Simulation-Demo)
+1. [Field Test](Field-Test)
+1. [Getting support](Support-guidelines)
 
 
 ### Developers Guide
 
-1. [Contribution Rules](https://github.com/CPFL/Autoware/wiki/Contribution-Rules) (**Must Read**)
-1. [Overview](https://github.com/CPFL/Autoware/wiki/Overview)
-1. [Specification](https://github.com/CPFL/Autoware/wiki/Specification)
-1. [Design Rules](https://github.com/CPFL/Autoware/wiki/Design-Rules)
-1. [Quality Control](https://github.com/CPFL/Autoware/wiki/Quality-Control)
-1. [Release Process](https://github.com/CPFL/Autoware/wiki/Release-Process)
-1. [Maintainers Note](https://github.com/CPFL/Autoware/wiki/Maintainers-Note)
+1. [Contributing to Autoware.AI](Contributing-to-Autoware)
+1. [Overview](Overview)
+1. [Specification](Specification)
+1. [Design Rules](Design-Rules)
+1. [Quality Control](Quality-Control)

@@ -51,7 +51,7 @@ Following the [LGSVL build instructions](https://github.com/lgsvl/simulator/blob
 
 ### Setup Autoware
 
-Follow the [Autoware installation instructions](https://github.com/CPFL/Autoware/wiki/Installation) to install Autoware.
+Follow the [Autoware installation instructions](Installation) to install Autoware.
 
 ### Download data
 
