@@ -83,13 +83,13 @@
    *Version 1.11 or newer* Compile using `colcon`.
 
    ```
-   $ colcon build
+   $ colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release
    ```
 
    *Version 1.10 or older* Compile using `catkin`
 
    ```
-   $ catkin_make
+   $ catkin_make -DCMAKE_BUILD_TYPE=Release
    ```
 
 
