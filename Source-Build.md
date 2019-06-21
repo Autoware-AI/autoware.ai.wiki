@@ -26,7 +26,7 @@
 % sudo apt-get install -y python-catkin-pkg python-rosdep python-wstool ros-$ROS_DISTRO-catkin libmosquitto-dev gksu
 ```
 
-### Additional system dependencies for Ubuntu 18.04 Melodic with CUDA support
+#### Additional system dependencies for Ubuntu 18.04 Melodic with CUDA support
 To enable CUDA support on Melodic, Eigen is required to be updated.<br>
 **WARNING: This might break your system, or the compilation of other programs**
 ```
@@ -90,6 +90,12 @@ To enable CUDA support on Melodic, Eigen is required to be updated.<br>
    ```
 
 1. Compile the workspace
+
+   *Version 1.12 or newer* compile with CUDA enabled
+
+   ```
+   $ AUTOWARE_COMPILE_WITH_CUDA=1 colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release
+   ```
 
    *Version 1.11 or newer* Compile using `colcon`.
 
