@@ -26,6 +26,17 @@
 % sudo apt-get install -y python-catkin-pkg python-rosdep python-wstool ros-$ROS_DISTRO-catkin libmosquitto-dev gksu
 ```
 
+### Additional system dependencies for Ubuntu 18.04 Melodic with CUDA support
+To enable CUDA support on Melodic, Eigen is required to be updated.<br>
+**WARNING: This might break your system, or the compilation of other programs**
+```
+% cd && wget http://bitbucket.org/eigen/eigen/get/3.3.7.tar.gz #Download Eigen
+% mkdir eigen && tar --strip-components=1 -xzvf 3.3.7.tar.gz -C eigen #Decompress
+% cd eigen && mkdir build && cd build && cmake .. && make && make install #Build and install
+% cd && rm -rf 3.3.7.tar.gz && rm -rf eigen #Remove downloaded and temporary files
+```
+**Only CUDA 10.0 is supported on Melodic**
+
 **NOTE: The following packages are not supported in ROS Kinetic.**
 - gazebo
 - orb slam
