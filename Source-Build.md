@@ -34,12 +34,12 @@
 
 ### How to build
 
-1. *Version 1.11 or newer* Install `colcon`
+1. *Version 1.11 or newer* Install `colcon` and `vcs`
 
    ```
    $ sudo apt-get install -y python3-pip python3-setuptools
    $ sudo pip3 install -U setuptools
-   $ sudo apt-get install -y python3-colcon-common-extensions
+   $ sudo apt-get install -y python3-colcon-common-extensions python3-vcstool
    ```
 
 1. Create a workspace
