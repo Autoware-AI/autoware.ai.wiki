@@ -49,7 +49,7 @@
 
 #### Additional system dependencies for CUDA support
 
-See [Supported Configurations](Source-Build#supported-configurations) above for which CUDA version to use with your OS.
+See [Requirements](Source-Build#requirements) above for which CUDA version to use with your OS.
 
 - For installation instructions for CUDA 10.0, see https://docs.nvidia.com/cuda/archive/10.0/cuda-installation-guide-linux/index.html.
 - For installation instructions for CUDA 9.1, see https://docs.nvidia.com/cuda/archive/9.1/cuda-installation-guide-linux/index.html.
