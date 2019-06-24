@@ -9,6 +9,11 @@
 | v1.9.1 | X | X | |
 | v1.9.0 | X | X | |
 
+**NOTE: The following packages are not supported in ROS Kinetic.**
+- gazebo
+- orb slam
+- dpm ocv
+
 ### Requirements
 
 | Product | Ubuntu 14.04 | Ubuntu 16.04 | Ubuntu 18.04 |
@@ -63,11 +68,6 @@ See [Requirements](Source-Build#requirements) above for which CUDA version to us
 % cd eigen && mkdir build && cd build && cmake .. && make && make install #Build and install
 % cd && rm -rf 3.3.7.tar.gz && rm -rf eigen #Remove downloaded and temporary files
 ```
-
-**NOTE: The following packages are not supported in ROS Kinetic.**
-- gazebo
-- orb slam
-- dpm ocv
 
 
 ### How to build
