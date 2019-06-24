@@ -1,17 +1,25 @@
-## 1.12.0
+### Supported Configurations
+
+| Autoware Version | Ubuntu 14.04 | Ubuntu 16.04 | Ubuntu 18.04 |
+| --- | --- | --- | --- |
+| v1.12.0 | | X | X |
+| v1.11.1 | | X | |
+| v1.11.0 | | X | |
+| v1.10.0 | | X | |
+| v1.9.1 | X | X | |
+| v1.9.0 | X | X | |
+
 ### Requirements
 
-| Ubuntu Version | 16.04 | 18.04 |
+| Product | Ubuntu 16.04 | Ubuntu 18.04 |
 | --- | --- | --- |
 | ROS  | Kinetic  | Melodic |
 | Qt | 5.2.1 or higher | 5.9.5 or higher |
 | CUDA (optional) | 9.1 | 10.0 |
 | FlyCapture2 (optional) |   |   |
-| Armadillo |   |   |
+| Armadillo (optional) |   |   |
 
-**Please use Autoware v1.9.1 or lower if you wish to run on ROS Indigo.**
-
-#### System dependencies for Ubuntu 14.04 Indigo
+#### System dependencies for Ubuntu 14.04 / Indigo
 
 ```
 % sudo apt-get install -y  python-catkin-pkg python-rosdep python-wstool ros-$ROS_DISTRO-catkin
@@ -20,14 +28,23 @@
 % sudo apt-get install libmosquitto-dev
 ```
 
-**NOTE: Please do not install ros-indigo-velodyne-pointcloud package. If it is already installed, please uninstall it.**
+**NOTE for 14.04 / Indigo: Please do not install ros-indigo-velodyne-pointcloud package. If it is already installed, please uninstall it.**
 
 
-#### System dependencies for Ubuntu 16.04 Kinetic
+#### System dependencies for Ubuntu 16.04 / Kinetic
 ```
 % sudo apt-get update
-% sudo apt-get install -y python-catkin-pkg python-rosdep python-wstool ros-$ROS_DISTRO-catkin libmosquitto-dev gksu
+% sudo apt-get install -y python-catkin-pkg python-rosdep ros-$ROS_DISTRO-catkin gksu
+% sudo apt-get install -y python3-pip python3-colcon-common-extensions python3-setuptools python3-vcstool
+% pip3 install -U setuptools
 ```
+
+### System dependencies for Ubuntu 18.04 / Melodic
+```
+% sudo apt update
+% sudo apt install -y python-catkin-pkg python-rosdep rosdep-$ROS_DISTRO-catkin
+% sudo apt install -y python3-pip python3-colcon-common-extensions python3-setuptools python3-vcstool
+% pip3 install -U setuptools
 
 #### Additional system dependencies for Ubuntu 18.04 Melodic with CUDA support
 To enable CUDA support on Melodic, Eigen is required to be updated.<br>
