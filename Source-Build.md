@@ -47,7 +47,9 @@
 % pip3 install -U setuptools
 ```
 
-#### Additional system dependencies for Ubuntu 18.04 Melodic with CUDA support
+#### Additional system dependencies for CUDA support
+
+See [Supported Configurations](Supported Configurations) above for which CUDA version to use with your OS.
 
 - For installation instructions for CUDA 10.0, see https://docs.nvidia.com/cuda/archive/10.0/cuda-installation-guide-linux/index.html.
 - For installation instructions for CUDA 9.1, see https://docs.nvidia.com/cuda/archive/9.1/cuda-installation-guide-linux/index.html.
