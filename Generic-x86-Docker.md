@@ -1,4 +1,4 @@
-This page guides you to install and run Autoware on the Intel x86 processor (64 bits) using Docker. For other platforms, such as NVIDIA DRIVE, please check [here](https://github.com/CPFL/Autoware/wiki/Docker) whether they are supported. The outline of this page is as follows.
+This page guides you to install and run Autoware on the Intel x86 processor (64 bits) using Docker. For other platforms, such as NVIDIA DRIVE, please check [here](https://gitlab.com/autowarefoundation/autoware.ai/autoware/wikis/Docker) whether they are supported. The outline of this page is as follows.
 
 1. Docker Setup
 1. NVIDIA Docker Setup
@@ -98,11 +98,11 @@ Note: If you run into the following error
 docker: Error response from daemon: OCI runtime create failed: container_linux.go:348: starting container process caused "exec: \"nvidia-smi\": executable file not found in $PATH": unknown.
 ```
 
-Try Following these nvidia-docker [instructions](https://github.com/NVIDIA/nvidia-docker)
+Try following these nvidia-docker [instructions](https://github.com/NVIDIA/nvidia-docker)
 
 ## Autoware Docker Setup
 
-You can build the Autoware runtime environment using nvidia-docker. You may choose either to use the configuration of Docker Hub "as is" or to modify-then-recompile Dockerfile.
+You can build the Autoware runtime environment using Docker. You may choose either to use the images on Docker Hub "as is" or to modify-then-recompile the Dockerfiles locally.
 
 ### Case 1: Using Docker Hub "As Is"
    Move to the docker/generic directory in Autoware.
@@ -113,38 +113,35 @@ You can build the Autoware runtime environment using nvidia-docker. You may choo
    If you use the versions older than 1.10.0, modify the last sentence of run.sh in that directory: `autoware-$1` --> `autoware/autoware:latest-kinetic`
    (*comment out does not work, need to modify)
 
-   Run run.sh kinetic if you use Ubuntu 16.04, assuming that the default path is "/home/$USER/shared_dir".
+   Use the `run.sh` script to start and enter the Docker container.
    ``` bash
-   $ sudo sh run.sh            # v1.10.0 and after
-   $ sudo sh run.sh kinetic    # v1.9.1 and before
+   $ ./run.sh            # v1.10.0 and after
+   $ ./run.sh kinetic    # v1.9.1 and before
    ``` 
-   If you want to use your own path, run build.sh kinetic with the path argument.
-   ``` bash
-   $ sudo sh run.sh -s {SHARED_DIR_PATH}         # v1.10.0 and after
-   $ sudo sh run.sh kinetic {SHARED_DIR_PATH}    # v1.9.1 and before
-   ```
+   
+   Several command-line options are available to change the default behavior of this script. To see them, type: `./run.sh --help`.
 
 ### Case 2: Using modify-then-recompile Dockerfile
 #### Step 1: Autoware Docker Build
 
-   Move to the docker directory in Autoware.
+   Move to the generic (`x86_64`) docker directory in Autoware.
    ``` bash
    $ git clone https://gitlab.com/autowarefoundation/autoware.ai/autoware.git
    $ cd autoware/docker/generic
    ``` 
-   Run build.sh kinetic if you use Ubuntu 16.04.
+   Build the docker image from Dockerfiles in this directory - by default `Dockerfile.base`, `Dockerfile.cuda.kinetic`, and `Dockerfile`. 
    ``` bash
-   $ sudo sh build.sh kinetic
+   $ ./build.sh
    ```
+
+  Changing command-line options on the `build.sh` script will change which Dockerfiles are used and the name of the generated image. For more information, type: `./build.sh --help`.
+
 #### Step2: Autoware Docker Run
     
-   Run run.sh kinetic if you use Ubuntu 16.04, assuming that the default path is "/home/$USER/shared_dir".
+   To run and enter the container that you just built, use the following command:
    ``` bash
-   $ sudo sh run.sh -r "" -t autoware-kinetic    # v1.10.0 and after
-   $ sudo sh run.sh kinetic                      # v1.9.1 and before
+   $ ./run.sh -t local                     # v1.10.0 and after
+   $ ./run.sh kinetic                      # v1.9.1 and before
    ``` 
-   If you want to use your own path, run build.sh kinetic with the path argument.
-   ``` bash
-   $ sudo sh run.sh -r "" -t autoware-kinetic -s {SHARED_DIR_PATH}    # v1.10.0 and after
-   $ sudo sh run.sh kinetic {SHARED_DIR_PATH}                         # v1.9.1 and before
-   ```
+
+  Several command-line options are available to change the default behavior of this script. To see them, type: `./run.sh --help`.
