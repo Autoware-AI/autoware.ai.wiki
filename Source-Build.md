@@ -1,10 +1,13 @@
+## 1.12.0
 ### Requirements
 
-- ROS kinetic (Ubuntu 16.04)
-- Qt 5.2.1 or higher
-- CUDA (optional)
-- FlyCapture2 (optional)
-- Armadillo (optional)
+| Ubuntu Version | 16.04 | 18.04 |
+| --- | --- | --- |
+| ROS  | Kinetic  | Melodic |
+| Qt | 5.2.1 or higher | 5.9.5 or higher |
+| CUDA (optional) | 9.1 | 10.0 |
+| FlyCapture2 (optional) |   |   |
+| Armadillo |   |   |
 
 **Please use Autoware v1.9.1 or lower if you wish to run on ROS Indigo.**
 
