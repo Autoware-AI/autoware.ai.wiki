@@ -1,4 +1,4 @@
-[<img src="https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/master/docs/images/autoware_logo_1.png" width="230" height="54"/>](https://www.autoware.ai)
+[<img src="https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/master/docs/images/autoware_logo_1.png" width="230" height="29"/>](https://www.autoware.ai)
 
 ### [[Wiki Home](https://gitlab.com/autowarefoundation/autoware.ai/autoware/wikis/home)]
 ***
