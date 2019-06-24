@@ -11,11 +11,11 @@
 
 ### Requirements
 
-| Product | Ubuntu 16.04 | Ubuntu 18.04 |
-| --- | --- | --- |
-| ROS  | Kinetic  | Melodic |
-| Qt | 5.2.1 or higher | 5.9.5 or higher |
-| CUDA (optional) | 9.1 | 10.0 |
+| Product | Ubuntu 14.04 | Ubuntu 16.04 | Ubuntu 18.04 |
+| --- | --- | --- | --- |
+| ROS  | Indigo | Kinetic  | Melodic |
+| Qt | 4.8.6 or higher | 5.2.1 or higher | 5.9.5 or higher |
+| CUDA (optional) | 8.0GA(?) | 9.1 | 10.0 |
 | FlyCapture2 (optional) |   |   |
 | Armadillo (optional) |   |   |
 
@@ -56,7 +56,6 @@ To enable CUDA support on Melodic, Eigen is required to be updated.<br>
 % cd eigen && mkdir build && cd build && cmake .. && make && make install #Build and install
 % cd && rm -rf 3.3.7.tar.gz && rm -rf eigen #Remove downloaded and temporary files
 ```
-**Only CUDA 10.0 is supported on Melodic**
 
 **NOTE: The following packages are not supported in ROS Kinetic.**
 - gazebo
