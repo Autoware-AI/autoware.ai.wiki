@@ -84,7 +84,7 @@ $ cd && rm -rf 3.3.7.tar.gz && rm -rf eigen #Remove downloaded and temporary fil
    For the 1.12 release:
 
    ```
-   $ wget https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/1.12.0/autoware.ai.repos?inline=false 
+   $ wget -O autoware.ai.repos https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/1.12.0/autoware.ai.repos?inline=false 
    ```
 
    (Replace "1.12.0" with another version number to download that version.)
@@ -92,7 +92,7 @@ $ cd && rm -rf 3.3.7.tar.gz && rm -rf eigen #Remove downloaded and temporary fil
    For the master version (bleeding edge):
 
    ```
-   $ wget https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/master/autoware.ai.repos?inline=false
+   $ wget -O autoware.ai.repos https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/master/autoware.ai.repos?inline=false
    ```
 
 1. Download Autoware.AI into the workspace.
