@@ -1,7 +1,7 @@
 ### Supported Configurations
 
 | Autoware Version | Ubuntu 14.04 | Ubuntu 16.04 | Ubuntu 18.04 |
-| --- | --- | --- | --- |
+| --- | :---: | :---: | :---: |
 | v1.12.0 | | X | X |
 | v1.11.1 | | X | |
 | v1.11.0 | | X | |
