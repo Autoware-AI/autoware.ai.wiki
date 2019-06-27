@@ -20,7 +20,7 @@
 | --- | --- | --- | --- |
 | ROS  | Indigo | Kinetic  | Melodic |
 | Qt | 4.8.6 or higher | 5.2.1 or higher | 5.9.5 or higher |
-| CUDA (optional) | 8.0GA(?) | 9.1 | 10.0 |
+| CUDA (optional) | 8.0GA(?) | 9.0 | 10.0 |
 | FlyCapture2 (optional) |   |   |
 | Armadillo (optional) |   |   |
 
@@ -47,7 +47,7 @@ $ pip3 install -U setuptools
 #### System dependencies for Ubuntu 18.04 / Melodic
 ```
 $ sudo apt update
-$ sudo apt install -y python-catkin-pkg python-rosdep rosdep-$ROS_DISTRO-catkin
+$ sudo apt install -y python-catkin-pkg python-rosdep ros-$ROS_DISTRO-catkin
 $ sudo apt install -y python3-pip python3-colcon-common-extensions python3-setuptools python3-vcstool
 $ pip3 install -U setuptools
 ```
@@ -57,7 +57,7 @@ $ pip3 install -U setuptools
 See [Requirements](Source-Build#requirements) above for which CUDA version to use with your OS.
 
 - For installation instructions for CUDA 10.0, see https://docs.nvidia.com/cuda/archive/10.0/cuda-installation-guide-linux/index.html.
-- For installation instructions for CUDA 9.1, see https://docs.nvidia.com/cuda/archive/9.1/cuda-installation-guide-linux/index.html.
+- For installation instructions for CUDA 9.0, see https://docs.nvidia.com/cuda/archive/9.0/cuda-installation-guide-linux/index.html.
 - For installation instructions for CUDA 8.0GA, see https://docs.nvidia.com/cuda/archive/8.0/cuda-installation-guide-linux/index.html.
 
 **NOTE**: To enable CUDA support on Melodic, Eigen is required to be updated.<br>
@@ -84,7 +84,7 @@ $ cd && rm -rf 3.3.7.tar.gz && rm -rf eigen #Remove downloaded and temporary fil
    For the 1.12 release:
 
    ```
-   $ wget -O autoware.ai.repos https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/1.12.0/autoware.ai.repos?inline=false 
+   $ wget -O autoware.ai.repos https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/1.12.0-alpha.2/autoware.ai.repos?inline=false 
    ```
 
    (Replace "1.12.0" with another version number to download that version.)
