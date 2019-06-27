@@ -118,7 +118,7 @@ $ cd && rm -rf 3.3.7.tar.gz && rm -rf eigen #Remove downloaded and temporary fil
 
    *Version 1.12 or newer with CUDA support*
    ```
-   $ AUTOWARE_ENABLE_CUDA=1 colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release
+   $ AUTOWARE_COMPILE_WITH_CUDA=1 colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release
    ```
 
    *Version 1.10 or older* Compile using `catkin`
