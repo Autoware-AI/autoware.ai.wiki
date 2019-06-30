@@ -72,6 +72,7 @@ $ cd && rm -rf 3.3.7.tar.gz && rm -rf eigen #Remove downloaded and temporary fil
 
 ### How to build
 
+#### For 1.12.0 (Not Yet Released) and Above
 1. Create a workspace
 
    ```
@@ -84,10 +85,8 @@ $ cd && rm -rf 3.3.7.tar.gz && rm -rf eigen #Remove downloaded and temporary fil
    For the 1.12 release:
 
    ```
-   $ wget -O autoware.ai.repos https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/1.12.0-alpha.2/autoware.ai.repos?inline=false 
+   $ wget -O autoware.ai.repos https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/1.12.0/autoware.ai.repos?inline=false 
    ```
-
-   (Replace "1.12.0" with another version number to download that version.)
 
    For the master version (bleeding edge):
 
@@ -110,13 +109,12 @@ $ cd && rm -rf 3.3.7.tar.gz && rm -rf eigen #Remove downloaded and temporary fil
 
 1. Compile the workspace
 
-   *Version 1.11 or newer* Compile using `colcon`.
-
+   *Without CUDA Support*
    ```
    $ colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release
    ```
 
-   *Version 1.12 or newer with CUDA support*
+   *With CUDA support*
    ```
    $ AUTOWARE_COMPILE_WITH_CUDA=1 colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release
    ```
@@ -127,6 +125,76 @@ $ cd && rm -rf 3.3.7.tar.gz && rm -rf eigen #Remove downloaded and temporary fil
    $ catkin_make -DCMAKE_BUILD_TYPE=Release
    ```
 
+#### For 1.12.0-alpha.2
+1. Clone the base repository.
+
+   ```
+   $ cd $HOME
+   $ git clone https://gitlab.com/autowarefoundation/autoware.ai/autoware.git -b release-1.12.0-alpha.2
+   ```
+
+1. Download the workspace for Autoware.AI.
+
+   ```
+   $ cd autoware/ros
+   $ vcs import src < ../autoware.ai.repos 
+   ```
+
+1. Install dependencies using `rosdep`.
+
+   ```
+   $ rosdep update
+   $ rosdep install -y --from-paths src --ignore-src --rosdistro $ROS_DISTRO
+   ```
+
+1. Compile the workspace
+
+   *Without CUDA Support*
+   ```
+   $ colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release
+   ```
+
+   *With CUDA support*
+   ```
+   $ AUTOWARE_COMPILE_WITH_CUDA=1 colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release
+   ```
+
+#### For 1.11.1 and Older
+
+1. Clone the GitHub repository.
+
+   ```
+   $ cd $HOME
+   $ git clone https://github.com/autowarefoundation/autoware.git
+   $ cd autoware
+   ```
+
+1. Check out the tag for the appropriate version. To see a list of versions, type `git tag`.
+
+   ```
+   $ git checkout 1.11.1
+   $ cd ros
+   ```
+
+1. Install dependencies using `rosdep`.
+
+   ```
+   $ rosdep update
+   $ rosdep install -y --from-paths src --ignore-src --rosdistro $ROS_DISTRO
+   ```
+
+1. Compile the workspace
+
+   *Version 1.11.0 or 1.11.1* Compile using `colcon`
+   ```
+   $ ./colcon_release
+   ```
+
+   *Version 1.10 or older* Compile using `catkin`
+
+   ```
+   $ ./catkin_make_release
+   ```
 
 ### DNN-based nodes
 
