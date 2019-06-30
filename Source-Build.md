@@ -119,12 +119,6 @@ $ cd && rm -rf 3.3.7.tar.gz && rm -rf eigen #Remove downloaded and temporary fil
    $ AUTOWARE_COMPILE_WITH_CUDA=1 colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release
    ```
 
-   *Version 1.10 or older* Compile using `catkin`
-
-   ```
-   $ catkin_make -DCMAKE_BUILD_TYPE=Release
-   ```
-
 #### For 1.12.0-alpha.2
 1. Clone the base repository.
 
