@@ -71,7 +71,7 @@ $ cd && rm -rf 3.3.7.tar.gz && rm -rf eigen #Remove downloaded and temporary fil
 
 
 ### How to build
-
+<!--
 #### For 1.12.0 (Not Yet Released) and Above
 1. Create a workspace
 
@@ -118,7 +118,7 @@ $ cd && rm -rf 3.3.7.tar.gz && rm -rf eigen #Remove downloaded and temporary fil
    ```
    $ AUTOWARE_COMPILE_WITH_CUDA=1 colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release
    ```
-
+-->
 #### For 1.12.0-alpha.2
 1. Clone the base repository.
 
