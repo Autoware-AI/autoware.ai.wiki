@@ -16,7 +16,7 @@ The preferred computing environment is listed below:
 
 The preferred computing hardware is the same as above. The cross-build Docker images will allow you to build and run Autoware targeted for `arm64`-based hardware on an x86 machine.
 
-[>> Run in Cross-build aarch64 Docker](aarch64-Docker)
+[>> Run in Cross-build aarch64 Docker](aarch64-cross-Docker)
 
 ## NVIDIA DRIVE
 
