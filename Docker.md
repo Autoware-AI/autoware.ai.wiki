@@ -2,8 +2,9 @@ To build or run Autoware, we strongly recommend using our Docker environments. A
 
 ## Generic `amd64` (64-bit x86) Docker
 
-The preferred computing hardware is listed below:
+The preferred computing environment is listed below:
 
+* Ubuntu 14.04 / 16.04 / 18.04
 * Intel Core i7 (preferred), Intel Core i5, Intel Atom, AMD Ryzen 7 (preferred), AMD Ryzen 5
 * 16GB to 32GB of RAM
 * More than 30GB of Storage (SSD recommended)
