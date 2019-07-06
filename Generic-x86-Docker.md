@@ -76,7 +76,6 @@ There are two ways to run Autoware in a docker image: You can run one of the pre
    **Note 2**: By default, the image will use the `latest-` Docker tag which will run the most recently-released version of Autoware. To change to an older version of Autoware, use the `-t` flag with the version (e.g. `./run.sh -t 1.10.0` for v1.10.0).
 
 ### Case 2: Creating a Custom Autoware Docker Image
-#### Step 1: Modify and Build
 
 1. Clone the `docker` repository and move into the `generic` docker folder.
    ``` bash
@@ -91,9 +90,7 @@ There are two ways to run Autoware in a docker image: You can run one of the pre
 
   **Note**: Passing command-line flags to the `build.sh` script will change which Dockerfiles are used, what is included in the image, which version of ROS is used, and the name of the generated image. For more information, type: `./build.sh --help`.
 
-#### Step2: Autoware Docker Run
-    
-   To run and enter the container that you just built using the default options, use the following command:
+3. By default, the `build.sh` script creates an image prefixed with `local-`. To run and enter the container that you just built using the default options, use the following command:
    ``` bash
    $ ./run.sh -t local
    ``` 
