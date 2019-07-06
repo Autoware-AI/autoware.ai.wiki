@@ -1,15 +1,21 @@
-To install Autoware, we strongly recommend using our Docker environments. The supported version of Autoware is newer than 1.6.0. In case that you do not want to use Docker for installation, please follow the instruction provided by [Source Build](Source-Build).
+To build or run Autoware, we strongly recommend using our Docker environments. Autoware newer than 1.6.0 is supported in Docker. In case you do not want to use Docker for installation, please follow the instruction provided by [Source Build](Source-Build).
 
-## Generic x86 (64 bits)
+## Generic `amd64` (64-bit x86) Docker
 
-The preferred computing environments are listed as follows:
+The preferred computing hardware is listed below:
 
-* Intel Core i7 (preferred), Core i5, Atom
-* 16GB to 32GB of main memory
-* More than 30GB of SSD
-* NVIDIA GTX GeForce GPU (980M or higher performance)
+* Intel Core i7 (preferred), Intel Core i5, Intel Atom, AMD Ryzen 7 (preferred), AMD Ryzen 5
+* 16GB to 32GB of RAM
+* More than 30GB of Storage (SSD recommended)
+* _Optional_: NVIDIA GTX GeForce GPU (980M or higher performance)
 
-[>> Install to Generic x86](Generic-x86-Docker)
+[>> Run in Generic x86 Docker](Generic-x86-Docker)
+
+## `arm64`/`aarch64` (64-bit ARM) cross-build Docker
+
+The preferred computing hardware is the same as above. The cross-build Docker images will allow you to build and run Autoware targeted for `arm64`-based hardware on an x86 machine.
+
+[>> Run in Cross-build aarch64 Docker](aarch64-Docker)
 
 ## NVIDIA DRIVE
 
