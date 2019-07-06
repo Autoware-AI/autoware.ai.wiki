@@ -1,147 +1,101 @@
-This page guides you to install and run Autoware on the Intel x86 processor (64 bits) using Docker. For other platforms, such as NVIDIA DRIVE, please check [here](https://gitlab.com/autowarefoundation/autoware.ai/autoware/wikis/Docker) whether they are supported. The outline of this page is as follows.
+This page guides you on how to install and run Autoware on x86_64-based processors (Intel / AMD) using Docker. For other platforms, such as NVIDIA DRIVE, please check the [Docker page](Docker) to determine whether they are supported. To use the Autoware Docker images, you must complete 3 steps:
 
-1. Docker Setup
-1. NVIDIA Docker Setup
-1. Autoware Docker Setup
+1. [Install Docker](#install-docker)
+1. [_Optional_: Install the NVidia Docker Runtime](#optional-install-the-nvidia-docker-runtime)
+1. [Run an Autoware Docker Image](#run-an-autoware-docker-image)
 
-## Docker Setup
-   You first need to build the Docker environment. If the following installation process does not work for you, please check [Docker's installation website](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/)
+## Install Docker
 
-###   Old Docker Cleanup
-   ```bash
-   $ sudo apt-get remove docker docker-engine docker.io
-   ```
-   You are ready to move on the next step if all Docker packages are removed.
+For instructions on installing Docker for use with Autoware, see the [Docker Installation](docker-installation) page.
 
-###  Docker CE Installation
-   This time you may want to install Docker using the repository, though there are several other ways to install Docker.
+## _Optional_: Install the NVidia Docker Runtime
 
-####  Step 1: Repository Setup
+In order to support use of an NVidia GPU from a Docker container, you must install the NVidia Docker Runtime. To do this, follow the steps below:
 
-   Do update on apt-get.
-   ```bash
-   $ sudo apt-get update
-   ```
-   Permit apt-get to access the repository.
-   ```bash
-   $ sudo apt-get install apt-transport-https ca-certificates curl software-properties-common
-   ```
-   Add Docker's official GPG key docker.
-   ```bash
-   $ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
-   ```
-   Validate the key. If you see the fingerprint below, you are reay to move on the next step.
-   ```bash
-   $ sudo apt-key fingerprint 0EBFCD88
+1. Install CUDA
+   If not already installed, Install CUDA for your platform. For compatible versions and installation instructions, see the [Source Build](Source-Build) page.
 
-   pub 4096R/0EBFCD88 2017-02-22
-   Key fingerprint = 9DC8 5822 9FC7 DD38 854A E2D8 8D81 803C 0EBF CD88
-   uid Docker Release (CE deb)
-   sub 4096R/F273FCD8 2017-02-22
-   ```
-   Install the repository.
-   ``` bash
-   $ sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
-   ```
-#### Step 2: Docker CE Installation
-
-   Update on apt-get.
-   ``` bash
-   $ sudo apt-get update
-   ```
-   Install the latest version of Docker CE.
-   ``` bash
-   $ sudo apt-get install docker-ce
-   ``` 
-   Validate the installation succeeded.
-   ``` bash
-   $ sudo docker run hello-world
-   ``` 
-
-## NVIDIA Docker Setup
-
-You need to install Docker Plugin provided by NVIDIA in order to access NVIDIA GPUs from Docker Container.
-
-If not already installed, Install CUDA drivers for your platform: [Linux](
-https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#package-manager-installation)
-
-Download the .deb file.
+2. Install NVidia Runtime version 1.0
+   Download the .deb file.
    ``` bash
    $ wget https://github.com/NVIDIA/nvidia-docker/releases/download/v1.0.1/nvidia-docker_1.0.1-1_amd64.deb
    ``` 
-Install the downloaded .deb file.
+   Install the downloaded .deb file.
    ``` bash
    $ sudo dpkg -i nvidia-docker_1.0.1-1_amd64.deb
    ``` 
-Check if the nvidia-docker service exists.
+   Check if the `nvidia-docker` service exists.
    ``` bash
    $ systemctl list-units --type=service | grep -i nvidia-docker
    ``` 
-If the above fails, check with
+   If the above fails, check with
    ``` bash
    $ systemctl list-units --type=service | grep -i nvidia-docker-plugin
    ```
-Install modprobe if even the above throws error
+   Install `nvidia-modprobe` if even the above throws an error.
    ``` bash
    $ sudo apt-get install nvidia-modprobe
    ```
-Check if the nvidia-docker service runs with
+   Check if the `nvidia-docker` runtime is available with:
    ``` bash
    $ sudo nvidia-docker run --rm nvidia/cuda nvidia-smi
    ``` 
-If the above does not run, check with
+   If the above does not run, try:
    ``` bash
    $ sudo nvidia-docker-plugin run --rm nvidia/cuda nvidia-smi
    ``` 
-Note: If you run into the following error 
-```bash
-docker: Error response from daemon: OCI runtime create failed: container_linux.go:348: starting container process caused "exec: \"nvidia-smi\": executable file not found in $PATH": unknown.
-```
 
-Try following these nvidia-docker [instructions](https://github.com/NVIDIA/nvidia-docker)
+   Note: If you run into the following error 
+   ```bash
+    docker: Error response from daemon: OCI runtime create failed: container_linux.go:348: starting container process caused "exec: \"nvidia-smi\": executable file not found in $PATH": unknown.
+   ```
 
-## Autoware Docker Setup
+   Try following the offical `nvidia-docker` [instructions](https://github.com/NVIDIA/nvidia-docker)
 
-You can build the Autoware runtime environment using Docker. You may choose either to use the images on Docker Hub "as is" or to modify-then-recompile the Dockerfiles locally.
+## Run an Autoware Docker Image
 
-### Case 1: Using Docker Hub "As Is"
-   Move to the docker/generic directory in Autoware.
+There are two ways to run Autoware in a docker image: You can run one of the pre-built docker images from Autoware or modify the Dockerfiles in the repository and build and run your own, custom image.
+
+**Note**: The Docker images do not yet use the new `autoware.ai/src` installation instructions so all source code and pre-built binaries can be found in the `/home/autoware/Autoware/ros` folder.
+
+### Case 1: Using Pre-built Autoware Docker Images
+   The pre-built Autoware images include all of the necessary prerequisites for a given release of Autoware. By default, they also contain the Autoware source code for that release and pre-compiled binaries. To run one of these images:
+
+1. Clone the `docker` repository and move into the `generic` docker folder.
    ``` bash
-   $ git clone https://gitlab.com/autowarefoundation/autoware.ai/autoware.git
-   $ cd autoware/docker/generic
-   ``` 
-   If you use the versions older than 1.10.0, modify the last sentence of run.sh in that directory: `autoware-$1` --> `autoware/autoware:latest-kinetic`
-   (*comment out does not work, need to modify)
+   $ git clone https://gitlab.com/autowarefoundation/autoware.ai/docker.git
+   $ cd docker/generic
+   ```
 
-   Use the `run.sh` script to start and enter the Docker container.
+2. Use the `run.sh` script to start and enter the Docker container.
    ``` bash
-   $ ./run.sh            # v1.10.0 and after
-   $ ./run.sh kinetic    # v1.9.1 and before
+   $ ./run.sh
    ``` 
+   **Note 1**: By default, the above script will run a Docker image which is pre-compiled, based on Ubuntu 16.04 / ROS Kinetic, with CUDA / NVidia Docker support enabled, using the latest official release of Autoware. Several flags can be passed to the `./run.sh` script to change this behavior. Run `./run.sh -h` to see all available flags.
    
-   Several command-line options are available to change the default behavior of this script. To see them, type: `./run.sh --help`.
+   **Note 2**: By default, the image will use the `latest-` Docker tag which will run the most recently-released version of Autoware. To change to an older version of Autoware, use the `-t` flag with the version (e.g. `./run.sh -t 1.10.0` for v1.10.0).
 
-### Case 2: Using modify-then-recompile Dockerfile
-#### Step 1: Autoware Docker Build
+### Case 2: Creating a Custom Autoware Docker Image
+#### Step 1: Modify and Build
 
-   Move to the generic (`x86_64`) docker directory in Autoware.
+1. Clone the `docker` repository and move into the `generic` docker folder.
    ``` bash
-   $ git clone https://gitlab.com/autowarefoundation/autoware.ai/autoware.git
-   $ cd autoware/docker/generic
+   $ git clone https://gitlab.com/autowarefoundation/autoware.ai/docker.git
+   $ cd docker/generic
    ``` 
-   Build the docker image from Dockerfiles in this directory - by default `Dockerfile.base`, `Dockerfile.cuda.kinetic`, and `Dockerfile`. 
+
+2. Before building the image, you can modify the Dockerfile files in the `generic` folder to change the generated image. Once you have modified them to your liking, build the docker image using the `build.sh` script: 
    ``` bash
    $ ./build.sh
    ```
 
-  Changing command-line options on the `build.sh` script will change which Dockerfiles are used and the name of the generated image. For more information, type: `./build.sh --help`.
+  **Note**: Passing command-line flags to the `build.sh` script will change which Dockerfiles are used, what is included in the image, which version of ROS is used, and the name of the generated image. For more information, type: `./build.sh --help`.
 
 #### Step2: Autoware Docker Run
     
-   To run and enter the container that you just built, use the following command:
+   To run and enter the container that you just built using the default options, use the following command:
    ``` bash
-   $ ./run.sh -t local                     # v1.10.0 and after
-   $ ./run.sh kinetic                      # v1.9.1 and before
+   $ ./run.sh -t local
    ``` 
 
-  Several command-line options are available to change the default behavior of this script. To see them, type: `./run.sh --help`.
+  **Note**: Several command-line options are available to change the default behavior of this script. To see them, type: `./run.sh --help`.
