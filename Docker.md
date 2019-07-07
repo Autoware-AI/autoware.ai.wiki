@@ -11,12 +11,12 @@ The preferred computing environment is listed below:
 * _Optional_: NVIDIA GTX GeForce GPU (980M or higher performance)
 
 [>> Run in Generic x86 Docker](Generic-x86-Docker)
-
+<!--
 ## `arm64`/`aarch64` (64-bit ARM) cross-build Docker
 
 The preferred computing hardware is the same as above. The cross-build Docker images will allow you to build and run Autoware targeted for `arm64`-based hardware on an x86 machine.
 
-[>> Run in Cross-build aarch64 Docker](aarch64-Cross-Build-Docker)
+[>> Run in Cross-build aarch64 Docker](aarch64-Cross-Build-Docker) -->
 
 ## NVIDIA DRIVE
 
