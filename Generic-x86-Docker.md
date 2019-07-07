@@ -56,7 +56,7 @@ In order to support use of an NVidia GPU from a Docker container, you must insta
 
 There are two ways to run Autoware in a docker image: You can run one of the pre-built docker images from Autoware or modify the Dockerfiles in the repository and build and run your own, custom image.
 
-**Note**: The Docker images do not yet use the new `autoware.ai/src` installation instructions so all source code and pre-built binaries can be found in the `/home/autoware/Autoware/ros` folder.
+**Note**: Docker images older than version 1.12.0-beta.1 do not use the new installation method utilizing `autoware.ai.repos` so all source code and pre-built binaries can be found in the `/home/autoware/Autoware/ros` folder. Images for 1.12.0-beta.1 and newer will have their source code and pre-built binaries in `/home/autoware/Autoware`.
 
 ### Case 1: Using Pre-built Autoware Docker Images
    The pre-built Autoware images include all of the necessary prerequisites for a given release of Autoware. By default, they also contain the Autoware source code for that release and pre-compiled binaries. To run one of these images:
