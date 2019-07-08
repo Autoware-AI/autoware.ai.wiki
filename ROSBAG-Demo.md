@@ -23,15 +23,8 @@ Once the demo goes well, you can visit [ROSBAG STORE](https://rosbag.tier4.jp) t
 - Autoware run from docker image: the demo _data_ and _rosbag_ have been downloaded into the _shared_dir_ folder within the host. Please go to step 3.
 
 #### Steps
-1. Please checkout the release version 1.10.0 for this demo.
 
-`$ git checkout tags/1.10.0`
-
-2. And build it (using `catkin`) following the steps in [Source-Build](Source-Build). Source the Autoware workspace once the compilation has finished:
-
-`$ source devel/setup.bash`
-
-3. Create the _.autoware_ directory and extract the demo data inside.
+1. Create the _.autoware_ directory and extract the demo data inside.
 <pre> 
 $ cd ~
 $ mkdir .autoware
@@ -41,10 +34,11 @@ $ tar zxfv sample_moriyama_150324.tar.gz
 $ tar zxfv sample_moriyama_data.tar.gz
 </pre>
 
-4. Run Autoware
+1. Run Autoware
 ```
-$ cd ../Autoware/ros
-$ ./run
+$ cd autoware.ai
+$ source devel/setup.bash
+$ roslaunch runtime_manager run
 ```
 5. Go to the _Simulation_ tab of Autoware Runtime Manager (ARM), and load the sample ROSBAG data, which is located in `~/.autoware`. _Show Hidden Files_ needs to be checked for the `.autoware` folder to be displayed.
 
