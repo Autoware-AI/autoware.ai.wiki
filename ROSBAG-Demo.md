@@ -50,7 +50,7 @@ Once the demo goes well, you can visit [ROSBAG STORE](https://rosbag.tier4.jp) t
 
    ```
    $ cd autoware.ai
-   $ source devel/setup.bash
+   $ source install/setup.bash
    $ roslaunch runtime_manager run
    ```
 
