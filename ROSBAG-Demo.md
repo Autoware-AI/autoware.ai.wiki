@@ -53,7 +53,7 @@ Once the demo goes well, you can visit [ROSBAG STORE](https://rosbag.tier4.jp) t
    ```
    $ cd autoware.ai
    $ source install/setup.bash
-   $ ruslaunch runtime_manager runtime_manager.launch
+   $ roslaunch runtime_manager runtime_manager.launch
    ```
 
    *For Autoware version 1.11.0 and 1.11.1*
