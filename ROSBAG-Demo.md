@@ -48,10 +48,28 @@ Once the demo goes well, you can visit [ROSBAG STORE](https://rosbag.tier4.jp) t
 
 1. Run Autoware
 
+   *For Autoware version 1.12.0 and Newer*
+
    ```
    $ cd autoware.ai
    $ source install/setup.bash
-   $ roslaunch runtime_manager run
+   $ ruslaunch runtime_manager runtime_manager.launch
+   ```
+
+   *For Autoware version 1.11.0 and 1.11.1*
+
+   ```
+   $ cd autoware/ros
+   $ source install/setup.bash
+   $ ./run
+   ```
+
+   *For Autoware version 1.10.0 or older*
+
+   ```
+   $ cd autoware/ros
+   $ source devel/setup.bash
+   $ ./run
    ```
 
 1. Go to the `Simulation` tab of Autoware Runtime Manager (ARM), and load the sample ROSBAG data, which is located in `~/.autoware`. `Show Hidden Files` needs to be checked for the `.autoware` folder to be displayed.
