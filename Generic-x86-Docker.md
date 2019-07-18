@@ -10,47 +10,15 @@ For instructions on installing Docker for use with Autoware, see the [Docker Ins
 
 ## _Optional_: Install the NVidia Docker Runtime
 
-In order to support use of an NVidia GPU from a Docker container, you must install the NVidia Docker Runtime. To do this, follow the steps below:
+In order to support use of an NVidia GPU from a Docker container, you must install the NVidia Docker Runtime. To do this, see the [official installation instructions](https://github.com/NVIDIA/nvidia-docker/wiki/Installation-(version-2.0)).
 
-1. Install CUDA
-   If not already installed, Install CUDA for your platform. For compatible versions and installation instructions, see the [Source Build](Source-Build) page.
+**Note on supported versions**: Autoware supports Nvidia-Docker 2 with Ubuntu 18.04 or Ubuntu 16.04 on the host. However, users may run into trouble if they have the following configuration:
 
-2. Install NVidia Runtime version 1.0
-   Download the .deb file.
-   ``` bash
-   $ wget https://github.com/NVIDIA/nvidia-docker/releases/download/v1.0.1/nvidia-docker_1.0.1-1_amd64.deb
-   ``` 
-   Install the downloaded .deb file.
-   ``` bash
-   $ sudo dpkg -i nvidia-docker_1.0.1-1_amd64.deb
-   ``` 
-   Check if the `nvidia-docker` service exists.
-   ``` bash
-   $ systemctl list-units --type=service | grep -i nvidia-docker
-   ``` 
-   If the above fails, check with
-   ``` bash
-   $ systemctl list-units --type=service | grep -i nvidia-docker-plugin
-   ```
-   Install `nvidia-modprobe` if even the above throws an error.
-   ``` bash
-   $ sudo apt-get install nvidia-modprobe
-   ```
-   Check if the `nvidia-docker` runtime is available with:
-   ``` bash
-   $ sudo nvidia-docker run --rm nvidia/cuda nvidia-smi
-   ``` 
-   If the above does not run, try:
-   ``` bash
-   $ sudo nvidia-docker-plugin run --rm nvidia/cuda nvidia-smi
-   ``` 
+- Host uses Ubuntu 16.04
+- Host uses Nvidia Optimus graphics
+- Docker uses Ubuntu 16.04 (ROS Kinetic)
 
-   Note: If you run into the following error 
-   ```bash
-    docker: Error response from daemon: OCI runtime create failed: container_linux.go:348: starting container process caused "exec: \"nvidia-smi\": executable file not found in $PATH": unknown.
-   ```
-
-   Try following the offical `nvidia-docker` [instructions](https://github.com/NVIDIA/nvidia-docker)
+In this configuration, users may receive the warning `Could not initialize OpenGL for RasterGLSurface, reverting to RasterSurface` when attempting to run a graphical application from within the container. All nodes which do not display graphics should run fine. To correct this, use the Ubuntu 18.04 Docker image or use different hardware. This is a known limitation of interactions between the Nvidia Optimus graphics driver and Nvidia Docker 2.
 
 ## Run an Autoware Docker Image
 
