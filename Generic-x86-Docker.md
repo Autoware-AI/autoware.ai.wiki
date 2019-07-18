@@ -1,24 +1,24 @@
 This page guides you on how to install and run Autoware on x86_64-based processors (Intel / AMD) using Docker. For other platforms, such as NVIDIA DRIVE, please check the [Docker page](Docker) to determine whether they are supported. To use the Autoware Docker images, you must complete 3 steps:
 
 1. [Install Docker](#install-docker)
-1. [_Optional_: Install the NVidia Docker Runtime](#optional-install-the-nvidia-docker-runtime)
+1. [_Optional_: Install the NVIDIA Docker Runtime](#optional-install-the-nvidia-docker-runtime)
 1. [Run an Autoware Docker Image](#run-an-autoware-docker-image)
 
 ## Install Docker
 
 For instructions on installing Docker for use with Autoware, see the [Docker Installation](docker-installation) page.
 
-## _Optional_: Install the NVidia Docker Runtime
+## _Optional_: Install the NVIDIA Docker Runtime
 
-In order to support use of an NVidia GPU from a Docker container, you must install the NVidia Docker Runtime. To do this, see the [official installation instructions](https://github.com/NVIDIA/nvidia-docker/wiki/Installation-(version-2.0)).
+In order to support use of an NVIDIA GPU from a Docker container, you must install the NVIDIA Docker Runtime. To do this, see the [official installation instructions](https://github.com/NVIDIA/nvidia-docker/wiki/Installation-(version-2.0)).
 
-**Note on supported versions**: Autoware supports Nvidia-Docker 2 with Ubuntu 18.04 or Ubuntu 16.04 on the host. However, users may run into trouble if they have the following configuration:
+**Note on supported versions**: Autoware supports NVIDIA Docker 2 with Ubuntu 18.04 or Ubuntu 16.04 on the host. However, users may run into trouble if they have the following configuration:
 
 - Host uses Ubuntu 16.04
-- Host uses Nvidia Optimus graphics
+- Host uses NVIDIA Optimus graphics
 - Docker uses Ubuntu 16.04 (ROS Kinetic)
 
-In this configuration, users may receive the warning `Could not initialize OpenGL for RasterGLSurface, reverting to RasterSurface` when attempting to run a graphical application from within the container. All nodes which do not display graphics should run fine. To correct this, use the Ubuntu 18.04 Docker image or use different hardware. This is a known limitation of interactions between the Nvidia Optimus graphics driver and Nvidia Docker 2.
+In this configuration, users may receive the warning `Could not initialize OpenGL for RasterGLSurface, reverting to RasterSurface` when attempting to run a graphical application from within the container. All nodes which do not display graphics should run fine. To correct this, use the Ubuntu 18.04 Docker image or use different hardware. This is a known limitation of interactions between the NVIDIA Optimus graphics driver and NVIDIA Docker 2.
 
 ## Run an Autoware Docker Image
 
