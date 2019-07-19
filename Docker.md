@@ -1,4 +1,4 @@
-To build or run Autoware, we strongly recommend using our Docker environments. Autoware newer than 1.6.0 is supported in Docker. In case you do not want to use Docker for installation, please follow the instruction provided by [Source Build](Source-Build).
+To build or run Autoware, we strongly recommend using our Docker environments. Autoware newer than 1.7.0 is supported in Docker. In case you do not want to use Docker for installation, please follow the instruction provided by [Source Build](Source-Build).
 
 ## Generic `amd64` (64-bit x86) Docker
 
