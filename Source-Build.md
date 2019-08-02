@@ -10,7 +10,6 @@
 | v1.9.0 | X | X | |
 
 **NOTE: The following packages are not supported in ROS Kinetic.**
-- gazebo
 - orb slam
 - dpm ocv
 
