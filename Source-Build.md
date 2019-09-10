@@ -127,7 +127,7 @@ $ cd && rm -rf 3.3.7.tar.gz && rm -rf eigen #Remove downloaded and temporary fil
 
    ```
    $ cd $HOME
-   $ git clone https://github.com/autowarefoundation/autoware.git
+   $ git clone https://gitlab.com/autowarefoundation/autoware.git
    $ cd autoware
    ```
 
