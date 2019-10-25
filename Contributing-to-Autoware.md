@@ -167,7 +167,7 @@ For contributions to Autoware.AI, choose the style guide appropriate to your con
 In many cases, there are tools available that can check your code and documentation.
 
 - For code that is using ROS 1:
-  - For C++ code, follow the [ROS C++ style guide]().
+  - For C++ code, follow the [ROS C++ style guide](http://wiki.ros.org/CppStyleGuide).
     You can use [this configuration](https://github.com/davetcoleman/roscpp_code_format) for the [clang-format tool](https://clang.llvm.org/docs/ClangFormat.html) to automatically format your code correctly.
     Consider also using tools such as [cpplint](https://github.com/cpplint/cpplint) to identify additional potential problems.
   - For Python code, follow the [ROS Python style guide](http://wiki.ros.org/PyStyleGuide).
