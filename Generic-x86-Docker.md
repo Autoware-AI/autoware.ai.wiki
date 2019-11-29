@@ -10,15 +10,9 @@ For instructions on installing Docker for use with Autoware, see the [Docker Ins
 
 ## _Optional_: Install the NVIDIA Docker Runtime
 
+**NOTE:** If you are using a recent version of Docker (19.03 or later), then you do not need to install the NVIDIA Docker Runtime because GPUs are supported natively in the Docker engine. See the [instructions on the Docker Website](https://docs.docker.com/engine/reference/commandline/run/#access-an-nvidia-gpu) for enabling this feature.
+
 In order to support use of an NVIDIA GPU from a Docker container, you must install the NVIDIA Docker Runtime. To do this, see the [official installation instructions](https://github.com/NVIDIA/nvidia-docker/wiki/Installation-(version-2.0)).
-
-**Note on supported versions**: Autoware supports NVIDIA Docker 2 with Ubuntu 18.04 or Ubuntu 16.04 on the host. However, users may run into trouble if they have the following configuration:
-
-- Host uses Ubuntu 16.04
-- Host uses NVIDIA Optimus graphics
-- Docker uses Ubuntu 16.04 (ROS Kinetic)
-
-In this configuration, users may receive the warning `Could not initialize OpenGL for RasterGLSurface, reverting to RasterSurface` when attempting to run a graphical application from within the container. All nodes which do not display graphics should run fine. To correct this, use the Ubuntu 18.04 Docker image or use different hardware. This is a known limitation of interactions between the NVIDIA Optimus graphics driver and NVIDIA Docker 2.
 
 ## Run an Autoware Docker Image
 
@@ -45,7 +39,7 @@ There are two ways to run Autoware in a docker image: You can run one of the pre
    ``` bash
    $ ./run.sh
    ``` 
-   **Note 1**: By default, the above script will run a Docker image which is pre-compiled, based on Ubuntu 16.04 / ROS Kinetic, with CUDA / NVidia Docker support enabled, using the latest official release of Autoware. Several flags can be passed to the `./run.sh` script to change this behavior. Run `./run.sh -h` to see all available flags.
+   **Note 1**: By default, the above script will run a Docker image which is pre-compiled, based on Ubuntu 18.04 / ROS Melodic, with CUDA / NVidia Docker support enabled, using the latest official release of Autoware. Several flags can be passed to the `./run.sh` script to change this behavior. Run `./run.sh -h` to see all available flags.
    
    **Note 2**: By default, the image will use the `latest-` Docker tag which will run the most recently-released version of Autoware. To change to an older version of Autoware, use the `-t` flag with the version (e.g. `./run.sh -t 1.10.0` for v1.10.0).
 
