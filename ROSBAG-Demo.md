@@ -20,7 +20,7 @@ Once the demo goes well, you can visit [ROSBAG STORE](https://rosbag.tier4.jp) t
 
 #### Assumptions
 - Autoware built from source: the demo `data` and `rosbag` have been downloaded into the _Downloads_ folder.
-- Autoware run from docker image: the demo `data` and `rosbag` have been downloaded into the `shared_dir` folder within the host. Please go to step 3.
+- Autoware run from docker image: the demo `data` and `rosbag` have been downloaded into the `shared_dir` folder within the host.
 
 #### Steps
 
