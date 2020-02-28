@@ -6,11 +6,13 @@ This demo will need the given 3D map and ROSBAG sample data. Please download the
 
    `$ wget https://autoware-ai.s3.us-east-2.amazonaws.com/sample_moriyama_data.tar.gz`
 
-1. Download the sample ROSBAG data (**LiDAR**: VELODYNE HDL-32E, **GNSS**: JAVAD GPS RTK Delta 3).  [[link](https://autoware-ai.s3.us-east-2.amazonaws.com/sample_moriyama_150324.tar.gz)]
+1. Download the sample data (**LiDAR**: VELODYNE HDL-32E, **GNSS**: JAVAD GPS RTK Delta 3) in [ROSBAG format](https://autoware-ai.s3.us-east-2.amazonaws.com/sample_moriyama_150324.tar.gz) or [ROSBAG2 format](https://autoware-ai.s3.us-east-2.amazonaws.com/sample_moriyama_150324.bag2.tar.gz).
 
-   `$ wget https://autoware-ai.s3.us-east-2.amazonaws.com/sample_moriyama_150324.tar.gz`
+   `$ wget https://autoware-ai.s3.us-east-2.amazonaws.com/sample_moriyama_150324.tar.gz` [Mirror](https://drive.google.com/open?id=1ZwNQIJolJ2ogzpNprh89jCj6NocLi78f)
 
-   [Mirror](https://drive.google.com/open?id=1ZwNQIJolJ2ogzpNprh89jCj6NocLi78f)
+   or
+
+   `$ wget https://autoware-ai.s3.us-east-2.amazonaws.com/sample_moriyama_150324.bag2.tar.gz`
 
 #### Want more data?
 
