@@ -34,7 +34,7 @@ h4. <a name="function">Q. Autowareにはどんな機能がありますか?</a>
 * シミュレーション
 
 h4. <a name="manual">Q. マニュアルはありますか?</a>
-*A.* "Autowareに含まれます。":https://gitlab.com/autowarefoundation/autoware.ai/autoware/tree/master/docs/jp
+*A.* "Autowareに含まれます。":https://github.com/Autoware-AI/autoware.ai/tree/master/docs/jp
 ただし、最新ではありません。
 
 h4. <a name="environment">Q. どの環境で動作しますか?</a>

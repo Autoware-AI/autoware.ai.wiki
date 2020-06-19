@@ -32,7 +32,7 @@ The pre-built Autoware containers include all of the necessary prerequisites for
 
 1. Clone the `docker` repository and move into the `generic` docker folder.
    ``` bash
-   $ git clone https://gitlab.com/autowarefoundation/autoware.ai/docker.git
+   $ git clone https://github.com/Autoware-AI/docker.git
    $ cd docker/generic
    ```
 
@@ -54,7 +54,7 @@ The "base" Autoware containers include a supported version of Ubuntu with all Au
 
 1. Clone the `docker` repository and move into the `generic` docker folder.
    ``` bash
-   $ git clone https://gitlab.com/autowarefoundation/autoware.ai/docker.git
+   $ git clone https://github.com/Autoware-AI/docker.git
    $ cd docker/generic
    ``` 
 

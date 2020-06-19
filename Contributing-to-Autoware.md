@@ -33,7 +33,7 @@ The Autoware development workflow is based on these principles:
   This is especially important during merge request reviews.
   Everyone is on the same side and thinking about the quality of the final code.
 
-You will need a GitLab account to contribute to Autoware.
+You will need a GitHub account to contribute to Autoware.
 To make a new contribution, you will first need to fork the repository into your own account.
 Following that, you can create a new branch in your forked repository for your new feature or bug fix and make a merge request from there once you have finished developing it.
 See the sections below for more detail on the steps involved.
@@ -49,7 +49,7 @@ If you are not familiar with Git or any of its more complex features such as reb
    The more detailed your design, the greater the chance your implementation will be accepted at the merge request review stage.
    If you can, it often helps to have semi-formal or formal models of your intended design's behaviour and structure.
 1. Communicate your attentions to the Autoware community (see [communication](#communication), above).
-1. If you have not done so already (such as for a previous feature or bug fix you developed), [fork the Autoware repository](https://docs.gitlab.com/ee/gitlab-basics/fork-project.html).
+1. If you have not done so already (such as for a previous feature or bug fix you developed), [fork the Autoware repository](https://help.github.com/en/github/getting-started-with-github/fork-a-repo).
 1. In your new fork, create a new branch by clicking the `Branch: master` button at the top left, above the list of source files and entering the name for the new branch to create.
    **Important:** Make sure your branch begins from the `master` branch of Autoware, not another feature or bug fix branch, unless someone from the community directs you to do otherwise.
 1. Clone your fork of Autoware to your computer and then check out the branch you have created.
@@ -68,13 +68,13 @@ If you are not familiar with Git or any of its more complex features such as reb
 
 1. Before making a merge request, make sure to read the merge request review guidelines to understand what conditions your merge request must meet to be acceptable.
 1. Before making a merge request, run the tests locally to ensure your additions are not going to break anything.
-1. To make a merge request, first [push your commits](https://docs.gitlab.com/ee/gitlab-basics/start-using-git.html#send-changes-to-gitlabcom) from your local copy to your fork of the Autoware repository on the GitLab servers.
-1. Go to the GitLab page for your Autoware fork and select the branch where your new feature or bug fix has been developed.
-1. Follow [the GitLab instructions on creating a new merge request](https://docs.gitlab.com/ee/gitlab-basics/add-merge-request.html).
+1. To make a merge request, first [push your commits](https://help.github.com/en/github/using-git/pushing-commits-to-a-remote-repository) from your local copy to your fork of the Autoware repository on the GitHub servers.
+1. Go to the GitHub page for your Autoware fork and select the branch where your new feature or bug fix has been developed.
+1. Follow [the GitHub instructions on creating a new merge request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests).
 1. When you make the merge request, fill out the merge request template.
    Provide as much detail about the purpose of the merge request as possible.
    Include all the design documentation to produced before you started to work on the implementation.
-   If you are implementing a feature or bug fix for which there is an existing issue on the issue tracker, make sure to [include the issue number in your merge request comments](https://docs.gitlab.com/ee/user/project/issues/automatic_issue_closing.html) using text such as "Fixes #42" or "Resolves #42".
+   If you are implementing a feature or bug fix for which there is an existing issue on the issue tracker, make sure to [include the issue number in your merge request comments](https://help.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword) using text such as "Fixes #42" or "Resolves #42".
    When giving your merge request a title, do not start the name with tags such as `[Feature]` or `Fix/`. Use [issue labels](#issue-labels) instead to indicate what type of merge request it is.
 1. If you know of a contributor who is suitable to review your merge request, request a review from them.
    This step is optional.
@@ -119,7 +119,7 @@ A merge request review will look at all aspects of the merge request.
   - Have the commits been signed for the [Developer Certificate of Origin](https://developercertificate.org/)?
 
 While performing the review, feel free to suggest changes to the code and documentation.
-If you are the person requesting the review, [enable edits from upstream contributors](https://docs.gitlab.com/ee/user/project/merge_requests/allow_collaboration.html) to speed up the review and improvement process.
+If you are the person requesting the review, [enable edits from upstream contributors](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/allowing-changes-to-a-pull-request-branch-created-from-a-fork) to speed up the review and improvement process.
 If you are a particularly dedicated reviewer, fork the repository that the merge request came from and make more substantial changes.
 Mention the original merge request in your commit message to get your changes added automatically, or if they are changes that require discussion, open a merge request against the original merge request.
 
@@ -217,7 +217,7 @@ Major releases, minor releases and hot-fix releases are all treated in this way.
 
 ## Milestones
 
-Autoware.AI uses [GitLab milestones](https://docs.gitlab.com/ee/user/project/milestones/) to manage the roadmap and the features targeted for each release.
+Autoware.AI uses [GitHub milestones](https://help.github.com/en/github/managing-your-work-on-github/about-milestones) to manage the roadmap and the features targeted for each release.
 Each issue is either targetted at an upcoming milestone, which means it is due to be included in that release, or it is not assigned to any milestone, which means that it is not currently on the roadmap for release.
 
 If you feel that a feature or bug fix should be included in an upcoming release, make a comment on the relevant issue stating which release you think it should be in and why.
@@ -227,28 +227,9 @@ If you feel particularly strongly about a feature being released soon and have t
 
 ## Issue labels
 
-Issues and merge requests are [tagged with labels](https://gitlab.com/groups/autowarefoundation/autoware.ai/-/labels) that describe their current step in the development process, as well as additional aspects such as needing more information from the original reporter.
-See the [labels page](https://gitlab.com/groups/autowarefoundation/autoware.ai/-/labels) for a list of labels used and their meaning.
+Issues and merge requests are [tagged with labels](https://help.github.com/en/github/managing-your-work-on-github/about-labels) that describe their current step in the development process, as well as additional aspects such as needing more information from the original reporter.
+See the [labels page](https://github.com/Autoware-AI/autoware.ai/labels) for a list of labels used and their meaning.
 
-If you are new to Autoware and looking for a feature or bug-fix to implement, look for those that have the [Good first issue](https://gitlab.com/groups/autowarefoundation/autoware.ai/-/issues?label_name%5B%5D=Good+first+issue) label.
+If you are new to Autoware and looking for a feature or bug-fix to implement, look for those that have the [Good first issue](https://github.com/Autoware-AI/autoware.ai/labels/good%20first%20issue) label.
 
 If you are filing a new issue or making a merge request, use either the `Bug` label, for bug reports and bug fixes, or the `Enhancement` label, for new or improved features and feature requests.
-
-
-## Task (Kanban) board
-
-Autoware.AI uses a [Kanban-style task board](https://gitlab.com/groups/autowarefoundation/autoware.ai/-/boards) to visually manage issues.
-The board has the following columns.
-
-- Backlog: Features and bug reports not currently assigned to a release.
-  These may be done in a future release, or they may not, depending on need and available development resources.
-- Do for next release: Contains the tasks that are queued up for the next release milestone.
-  This means that the issues are ready to begin development.
-  To make it to this column, a feature request or bug report cannot be waiting for more information or for another feature that is not queued up for the same or an earlier milestone.
-  If you are looking for features or bug fixes to implement, start in this column.
-- In progress: The feature or bug fix is being worked on by someone.
-  Trying to do this yourself now would be duplicating effort.
-- In review: A merge request for the feature has been received and it is going through the review process.
-  This may include making major changes.
-- Done: The task associated with the card is complete.
-  For feature requests and bug reports, the feature or bug fix has been merged.

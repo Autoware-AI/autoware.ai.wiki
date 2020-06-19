@@ -17,7 +17,7 @@ export LIBRARY_PATH=/usr/lib/OpenNI2/Drivers:$LIBRARY_PATH
 
 ### Why does Autoware need root privileges?
 Autoware changes the nice value and also changes the process scheduling policy.
-(See the [`proc_manager.py` file](https://gitlab.com/autowarefoundation/autoware.ai/utilities/blob/master/runtime_manager/scripts/proc_manager.py).)
+(See the [`proc_manager.py` file](https://github.com/Autoware-AI/utilities/blob/master/runtime_manager/scripts/proc_manager.py).)
 In addition, root may be necessary for the execution of the USB-UVC driver.
 
 # Mapping/Localization

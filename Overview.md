@@ -1,4 +1,4 @@
-![Autoware Overview](https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/master/docs/images/autoware_overview.png)
+![Autoware Overview](https://raw.githubusercontent.com/Autoware-AI/autoware.ai/master/docs/images/autoware_overview.png)
 
 This page describes an overview of Autoware based on the Version 2.0 design and implementation. For more details, you may refer to [the design rules](Design-Rules) and [the specification of Autoware](Specification).
 

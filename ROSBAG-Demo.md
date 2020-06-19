@@ -77,31 +77,31 @@ Once the demo goes well, you can visit [ROSBAG STORE](https://rosbag.tier4.jp) t
 1. Go to the `Simulation` tab of Autoware Runtime Manager (ARM), and load the sample ROSBAG data, which is located in `~/.autoware`. `Show Hidden Files` needs to be checked for the `.autoware` folder to be displayed.
 
    <p align="center">
-   <img src="https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/master/docs/images/demo_images/demo_load_rosbag.png" width="800">
+   <img src="https://raw.githubusercontent.com/Autoware-AI/autoware.ai/master/docs/images/demo_images/demo_load_rosbag.png" width="800">
    </p>
 
 1. Set the start time to `140`, then click `Play` and `Pause` just after it has started playing.
 
    <p align="center">
-   <img src="https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/master/docs/images/demo_images/demo_play_pause_rosbag.png" width="800">
+   <img src="https://raw.githubusercontent.com/Autoware-AI/autoware.ai/master/docs/images/demo_images/demo_play_pause_rosbag.png" width="800">
    </p>
 
 1. Launch RViz through the `RViz` button in the bottom-right corner of the ARM and load the `default.rviz` config provided with Autoware. To do this got to `File -> Open Config` and navigate to `autoware.ai/src/autoware/documentation/autoware_quickstart_examples/launch/rosbag_demo/default.rviz`.
 
    <p align="center">
-   <img src="https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/master/docs/images/demo_images/demo_load_rviz.png" width="800">
+   <img src="https://raw.githubusercontent.com/Autoware-AI/autoware.ai/master/docs/images/demo_images/demo_load_rviz.png" width="800">
    </p>
 
 1. Go to the `Quick Start` tab of ARM, and load the preinstalled roslaunch scripts one by one. The scripts are located in `autoware.ai/src/autoware/documentation/autoware_quickstart_examples/launch/rosbag_demo/`. The scripts need to be enabled by clicking on the left button as shown in the image for the `Map`. 
 
    <p align="center">
-   <img src="https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/master/docs/images/demo_images/demo_load_map.png" width="800">
+   <img src="https://raw.githubusercontent.com/Autoware-AI/autoware.ai/master/docs/images/demo_images/demo_load_map.png" width="800">
    </p>
 
 1. Un-pausing the simulation after starting the `Map` will show the pointcloud map in Rviz.
 
    <p align="center">
-   <img src="https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/master/docs/images/demo_images/demo_map_shown.png" width="800">
+   <img src="https://raw.githubusercontent.com/Autoware-AI/autoware.ai/master/docs/images/demo_images/demo_map_shown.png" width="800">
    </p>
 
 #### Video steps

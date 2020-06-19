@@ -87,14 +87,14 @@ $ cd && rm -rf 3.3.7.tar.gz && rm -rf eigen #Remove downloaded and temporary fil
    For the 1.12.0 release:
 
    ```
-   $ wget -O autoware.ai.repos "https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/1.12.0/autoware.ai.repos?inline=false"
+   $ wget -O autoware.ai.repos "https://raw.githubusercontent.com/Autoware-AI/autoware.ai/1.12.0/autoware.ai.repos"
    ```
    _For newer releases, replace 1.12.0 with the version you want to install._
 
    For the master version (bleeding edge):
 
    ```
-   $ wget -O autoware.ai.repos "https://gitlab.com/autowarefoundation/autoware.ai/autoware/raw/master/autoware.ai.repos?inline=false"
+   $ wget -O autoware.ai.repos "https://raw.githubusercontent.com/Autoware-AI/autoware.ai/master/autoware.ai.repos"
    ```
 
 1. Download Autoware.AI into the workspace.
@@ -129,7 +129,7 @@ $ cd && rm -rf 3.3.7.tar.gz && rm -rf eigen #Remove downloaded and temporary fil
 
    ```
    $ cd $HOME
-   $ git clone https://gitlab.com/autowarefoundation/autoware.ai/autoware.git
+   $ git clone https://github.com/Autoware-AI/autoware.ai.git
    $ cd autoware
    ```
 
@@ -170,4 +170,4 @@ To build these nodes please follow the respective node's README
 
 ### Next steps
 
-See the [ROS bag file demo](https://gitlab.com/autowarefoundation/autoware.ai/autoware/wikis/ROSBAG-Demo) for how to start Autoware.AI using some sample data.
+See the [ROS bag file demo](https://github.com/Autoware-AI/autoware.ai/wiki/ROSBAG-Demo) for how to start Autoware.AI using some sample data.
